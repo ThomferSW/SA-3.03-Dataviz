@@ -7,6 +7,7 @@
         return;
     }
 
+    const infobulle = window.creerInfobulleGraphique();
     const palette = getComputedStyle(document.documentElement);
     const couleurs = {
         support_physique: palette.getPropertyValue("--couleur-vert-olive").trim(),
@@ -78,7 +79,8 @@
                     ...item,
                     finPopularite: Math.max(item.popular_from, debutDeclin ?? data.metadata.period.end),
                     debutRegain,
-                    finRegain: finRegain ?? data.metadata.period.end
+                    finRegain: finRegain ?? data.metadata.period.end,
+                    nomCategorie: categories.find((categorie) => categorie.id === item.category)?.label || item.category
                 };
             });
 
@@ -91,8 +93,14 @@
         graphElement.removeAttribute("role");
 
         function dessiner() {
-            const largeur = Math.max(700, Math.floor(graphElement.clientWidth));
-            const marge = { haut: 96, droite: 30, bas: 48, gauche: 320 };
+            const largeur = Math.max(240, Math.floor(graphElement.clientWidth));
+            const compact = largeur < 540;
+            const marge = {
+                haut: compact ? 112 : 96,
+                droite: compact ? 12 : 30,
+                bas: compact ? 42 : 48,
+                gauche: compact ? Math.max(112, Math.floor(largeur * 0.4)) : 320
+            };
             const hauteur = Math.max(470, items.length * 34 + marge.haut + marge.bas);
             const debut = data.metadata.period.start;
             const fin = data.metadata.period.end;
@@ -109,7 +117,7 @@
             const svg = d3.select(graphElement)
                 .append("svg")
                 .attr("viewBox", `0 0 ${largeur} ${hauteur}`)
-                .attr("role", "img")
+                .attr("role", "group")
                 .attr("aria-labelledby", "titre-svg-supports description-svg-supports");
 
             svg.append("title")
@@ -121,18 +129,24 @@
 
             svg.append("text")
                 .attr("class", "titre-graphique")
-                .attr("x", marge.gauche)
+                .attr("x", compact ? 12 : marge.gauche)
                 .attr("y", 20)
-                .text("Apparition et périodes de popularité estimées");
+                .text(compact ? "Évolution des supports" : "Apparition et périodes de popularité estimées");
 
             const legende = svg.append("g").attr("aria-hidden", "true");
-            const positionsLegende = [
-                { categorie: categories[0], x: marge.gauche, y: 44 },
-                { categorie: categories[1], x: marge.gauche + 145, y: 44 },
-                { categorie: categories[2], x: marge.gauche, y: 68 }
-            ];
+            const positionsLegende = compact
+                ? [
+                    { categorie: categories[0], x: 12, y: 44, label: "Support" },
+                    { categorie: categories[1], x: 112, y: 44, label: "Appareil" },
+                    { categorie: categories[2], x: 12, y: 68, label: "Numérique" }
+                ]
+                : [
+                    { categorie: categories[0], x: marge.gauche, y: 44 },
+                    { categorie: categories[1], x: marge.gauche + 145, y: 44 },
+                    { categorie: categories[2], x: marge.gauche, y: 68 }
+                ];
 
-            positionsLegende.forEach(({ categorie, x, y }) => {
+            positionsLegende.forEach(({ categorie, x, y, label }) => {
                 const element = legende.append("g")
                     .attr("transform", `translate(${x}, ${y})`);
 
@@ -145,11 +159,13 @@
                     .attr("class", "legende-texte")
                     .attr("x", 18)
                     .attr("y", 13)
-                    .text(categorie.label);
+                    .text(label || categorie.label);
             });
 
             const legendeApparition = legende.append("g")
-                .attr("transform", `translate(${marge.gauche + 180}, 68)`);
+                .attr("transform", compact
+                    ? "translate(112, 68)"
+                    : `translate(${marge.gauche + 180}, 68)`);
             legendeApparition.append("circle")
                 .attr("cx", 5)
                 .attr("cy", 5)
@@ -162,7 +178,9 @@
                 .text("Apparition");
 
             const legendeRegain = legende.append("g")
-                .attr("transform", `translate(${marge.gauche + 285}, 68)`);
+                .attr("transform", compact
+                    ? "translate(12, 92)"
+                    : `translate(${marge.gauche + 285}, 68)`);
             legendeRegain.append("line")
                 .attr("x1", 0)
                 .attr("x2", 16)
@@ -200,9 +218,16 @@
                 .attr("y", echelleY.bandwidth() / 2)
                 .attr("text-anchor", "end")
                 .attr("dominant-baseline", "middle")
-                .text((item) => item.name)
-                .append("title")
-                .text((item) => item.name);
+                .text((item) => {
+                    if (!compact) {
+                        return item.name;
+                    }
+
+                    const longueurMax = Math.max(10, Math.floor((marge.gauche - 16) / 6));
+                    return item.name.length > longueurMax
+                        ? `${item.name.slice(0, longueurMax - 1)}…`
+                        : item.name;
+                });
 
             lignes.append("rect")
                 .attr("x", (item) => echelleX(item.popular_from))
@@ -211,9 +236,19 @@
                 .attr("height", echelleY.bandwidth() * 0.6)
                 .attr("rx", echelleY.bandwidth() * 0.3)
                 .attr("fill", (item) => couleurs[item.category] || couleurs.texte)
-                .attr("opacity", 0.82)
-                .append("title")
-                .text((item) => `Popularité estimée : ${item.popular_from} à ${item.finPopularite}`);
+                .attr("opacity", 0.82);
+
+            infobulle.connecter(lignes.selectAll("rect:not([stroke])"), (item) => ({
+                titre: item.name,
+                details: [
+                    { label: "Famille", valeur: item.nomCategorie },
+                    { label: "Première apparition", valeur: String(item.introduced) },
+                    { label: "Popularité estimée", valeur: `${item.popular_from}–${item.finPopularite}` },
+                    { label: "Période de pic", valeur: item.peak_period },
+                    { label: "Statut en 2026", valeur: item.status_2026 }
+                ],
+                contexte: item.description
+            }));
 
             lignes.filter((item) => item.debutRegain !== null)
                 .append("rect")
@@ -224,9 +259,17 @@
                 .attr("rx", echelleY.bandwidth() * 0.38)
                 .attr("fill", "none")
                 .attr("stroke", couleurs.apparition)
-                .attr("stroke-width", 2)
-                .append("title")
-                .text((item) => `Regain d'intérêt : ${item.debutRegain} à ${item.finRegain}`);
+                .attr("stroke-width", 2);
+
+            infobulle.connecter(lignes.selectAll("rect[stroke]"), (item) => ({
+                titre: `${item.name} — regain d’intérêt`,
+                details: [
+                    { label: "Période de regain estimée", valeur: `${item.debutRegain}–${item.finRegain}` },
+                    { label: "Première apparition", valeur: String(item.introduced) },
+                    { label: "Statut en 2026", valeur: item.status_2026 }
+                ],
+                contexte: item.description
+            }));
 
             lignes.append("circle")
                 .attr("cx", (item) => echelleX(item.introduced))
@@ -234,14 +277,23 @@
                 .attr("r", 5)
                 .attr("fill", couleurs.apparition)
                 .attr("stroke", couleurs.texte)
-                .attr("stroke-width", 1.5)
-                .append("title")
-                .text((item) => `${item.name} — apparition en ${item.introduced}. ${item.description}`);
+                .attr("stroke-width", 1.5);
+
+            infobulle.connecter(lignes.selectAll("circle"), (item) => ({
+                titre: item.name,
+                details: [
+                    { label: "Apparition", valeur: String(item.introduced) },
+                    { label: "Famille", valeur: item.nomCategorie },
+                    { label: "Technologie", valeur: item.medium },
+                    { label: "Statut en 2026", valeur: item.status_2026 }
+                ],
+                contexte: item.description
+            }));
 
             svg.append("g")
                 .attr("class", "axe")
                 .attr("transform", `translate(0, ${hauteur - marge.bas})`)
-                .call(d3.axisBottom(echelleX).ticks(6).tickFormat(d3.format("d")).tickSizeOuter(0));
+                .call(d3.axisBottom(echelleX).ticks(compact ? 4 : 6).tickFormat(d3.format("d")).tickSizeOuter(0));
         }
 
         dessiner();

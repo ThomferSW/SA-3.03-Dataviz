@@ -8,41 +8,49 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="vynil.png" />
     <title>Data'sound</title>
 </head>
 
 <body>
 
     <header id="top">
+        <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
         <div class="navbar">
             <a class="logo" href="#top" aria-label="Retour en haut de page">
                 <img src="vynil.png" alt="">
                 <span>Data'Sound</span>
             </a>
-            <ul class="nav">
-                <li><a href="index.html">Data'Sound</a></li>
-                <li><a href="#">La musique</a></li>
-                <li><a href="#">À propos</a></li>
-            </ul>
+            <nav aria-label="Navigation principale">
+                <ul class="nav">
+                    <li><a href="#graphique-supports">La chronologie</a></li>
+                    <li><a href="#graphique-ecoutes">Les écoutes</a></li>
+                    <li><a href="#lien-mentions-legales">À propos</a></li>
+                </ul>
+            </nav>
         </div>
     </header>
 
-    <section class="info">
+    <main id="contenu-principal" tabindex="-1">
+    <section class="info" aria-labelledby="titre-principal">
         <div class="infotext">
-            <h1>L'évolution des support musicaux depuis 1880...</h1>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore mollitia excepturi obcaecati, modi
-                tenetur fuga nemo quas quod magni eos. Explicabo similique aliquam incidunt officiis sunt voluptatibus
-                ea itaque voluptate? Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum a dignissimos quos
-                velit quidem nam consectetur earum illum vero aliquam, quis explicabo ut pariatur excepturi cumque
-                aliquid accusamus placeat maxime?</p>
+            <h1 id="titre-principal">L’évolution des supports musicaux depuis 1877</h1>
+            <p>Du cylindre phonographique au streaming, les façons d’enregistrer, de diffuser et d’écouter la musique
+                n’ont cessé de changer. Explore les grandes étapes de cette histoire et quelques habitudes d’écoute
+                observées grâce aux données publiques.</p>
+            <button class="controle-vinyle" id="controle-vinyle" type="button"
+                aria-controls="vinyle-en-rotation" aria-describedby="etat-vinyle">
+                Arrêter la rotation du vinyle
+            </button>
+            <span class="visuellement-cache" id="etat-vinyle" role="status" aria-live="polite"></span>
         </div>
         <div class="infoimg" role="img"
-            aria-label="Un disque vinyle tourne tandis que le bras de lecture se pose dessus">
+            aria-label="Un disque vinyle tourne avec un long bras de lecture posé près de son bord inférieur droit">
             <svg viewBox="0 0 480 360" aria-hidden="true" focusable="false">
                 <rect width="480" height="360" rx="24" fill="var(--couleur-vert-olive)" />
                 <circle cx="190" cy="180" r="146" fill="var(--couleur-vinyle)" />
                 <g transform="translate(190 180)">
-                    <g class="vinyle-rotation">
+                    <g class="vinyle-rotation" id="vinyle-en-rotation">
                         <circle r="137" fill="var(--couleur-vinyle)" stroke="var(--couleur-sillons)" stroke-width="2" />
                         <circle r="126" fill="none" stroke="var(--couleur-sillons)" stroke-width="2" />
                         <circle r="116" fill="none" stroke="var(--couleur-sillons)" stroke-width="2" />
@@ -57,29 +65,34 @@
                         <circle r="5" fill="var(--couleur-vinyle)" />
                     </g>
                 </g>
-                <circle cx="365" cy="54" r="25" fill="var(--couleur-vert-olive)" stroke="var(--couleur-creme)"
+                <circle cx="390" cy="42" r="24" fill="var(--couleur-vert-olive)" stroke="var(--couleur-creme)"
                     stroke-width="4" />
                 <g class="bras-lecture">
-                    <path d="M365 54 L278 105" fill="none" stroke="var(--couleur-creme)" stroke-width="12"
+                    <path d="M390 42 L300 204" fill="none" stroke="var(--couleur-creme)" stroke-width="12"
                         stroke-linecap="round" />
-                    <path d="M365 54 L278 105" fill="none" stroke="var(--couleur-vert-olive)" stroke-width="4"
+                    <path d="M390 42 L300 204" fill="none" stroke="var(--couleur-vert-olive)" stroke-width="4"
                         stroke-linecap="round" />
-                    <path d="M278 105 L270 119 L287 111 Z" fill="var(--couleur-corail)" />
-                    <circle cx="365" cy="54" r="8" fill="var(--couleur-corail)" />
+                    <path d="M294 195 L312 202 L305 221 L286 214 Z" fill="var(--couleur-corail)"
+                        stroke="var(--couleur-creme)" stroke-width="3" stroke-linejoin="round" />
+                    <path d="M289 214 L280 226" fill="none" stroke="var(--couleur-creme)" stroke-width="4"
+                        stroke-linecap="round" />
+                    <circle cx="390" cy="42" r="8" fill="var(--couleur-corail)" />
                 </g>
             </svg>
         </div>
     </section>
 
-    <section class="datainfo">
+    <section class="datainfo" aria-labelledby="titre-supports">
         <div class="datagraph">
-            <div id="graphique-supports" class="graphique-supports" role="status">Chargement du graphique…</div>
+            <div id="graphique-supports" class="graphique-supports" role="status" tabindex="-1">
+                Chargement du graphique…
+            </div>
             <p id="sources-dataviz" class="sources-dataviz">
                 <strong>Sources :</strong> chargement des références…
             </p>
         </div>
         <div class="datatext">
-            <h2>Tout ça à bine changé &nbsp;!</h2>
+            <h2 id="titre-supports">Tout ça a bien changé&nbsp;!</h2>
             <p>Chaque ligne correspond à un support. Lis l’axe des années de gauche à droite : le point corail indique
                 son apparition, la barre colorée sa période de popularité estimée et le contour corail un éventuel
                 regain d’intérêt. La légende précise la catégorie de chaque support.</p>
@@ -87,20 +100,23 @@
                 représentent pas des parts de marché.</p>
         </div>
     </section>
-    <section class="apidatainfos">
+    <section class="apidatainfos" aria-labelledby="titre-ecoutes">
         <div class="apiinfotext">
-            <h2>À quelles heures écoute-t-on le plus de musique&nbsp;?</h2>
+            <h2 id="titre-ecoutes">À quelles heures écoute-t-on le plus de musique&nbsp;?</h2>
             <p>Chaque barre représente le nombre d’écoutes enregistrées pour une heure de la journée. Le graphique
                 utilise les 50 dernières écoutes du compte public « rob »; les heures suivent le fuseau horaire de
                 l’appareil qui affiche la page.</p>
         </div>
         <div class="apiibfo">
-            <div id="graphique-ecoutes" class="graphique-ecoutes" role="status">
+            <div id="graphique-ecoutes" class="graphique-ecoutes" role="status" tabindex="-1">
                 Chargement des écoutes depuis ListenBrainz…
             </div>
             <p class="api-sources">
                 <strong>Sources :</strong>
                 <a href="https://listenbrainz.org/" target="_blank" rel="noopener noreferrer">Site web ListenBrainz</a>
+                ·
+                <a href="https://api.listenbrainz.org/1/user/rob/listens?count=50" target="_blank"
+                    rel="noopener noreferrer">API des 50 dernières écoutes du compte rob</a>
                 ·
                 <a href="https://listenbrainz.readthedocs.io/" target="_blank" rel="noopener noreferrer">
                     Documentation de l’API
@@ -108,6 +124,113 @@
             </p>
         </div>
     </section>
+    <section class="datainfo" aria-labelledby="description-formats">
+        <div class="datagraph">
+            <h2 class="titre-section-graphique" id="titre-formats">Les formats de musique recensés</h2>
+            <div id="graphique-formats" class="graphique-formats" role="status" tabindex="-1">
+                Chargement des données…
+            </div>
+            <p class="sources-dataviz">
+                <strong>Sources :</strong> <a href="infos.json">jeu de données infos.json</a>, compilé à partir de
+                références historiques telles que
+                <a href="https://www.loc.gov/collections/national-jukebox/articles-and-essays/history-of-the-cylinder-phonograph/"
+                    target="_blank" rel="noopener noreferrer">Library of Congress</a>,
+                <a href="https://www.sony.com/en/SonyInfo/CorporateInfo/History/" target="_blank"
+                    rel="noopener noreferrer">Sony</a> et
+                <a href="https://www.philips.com/a-w/about/news/archive.html" target="_blank"
+                    rel="noopener noreferrer">Philips</a>.
+            </p>
+        </div>
+        <div class="datatext">
+            <h2 id="description-formats">Quels types de formats ont marqué l’écoute&nbsp;?</h2>
+            <p>Ce graphique compte les éléments du jeu de données selon leur famille : supports physiques, appareils
+                de lecture ou modes de distribution numérique. Une même famille rassemble des technologies et des
+                périodes différentes.</p>
+            <p class="dataviz-methodologie">Il s’agit d’un classement des repères présentés dans le fichier JSON, pas
+                d’une mesure des ventes ou de la popularité.</p>
+        </div>
+    </section>
+    <section class="apidatainfos" aria-labelledby="titre-artistes">
+        <div class="apiinfotext">
+            <h2 id="titre-artistes">Quels artistes apparaissent le plus dans ces écoutes&nbsp;?</h2>
+            <p>Les artistes sont classés selon leur nombre d’apparitions dans les 50 dernières écoutes renvoyées par
+                ListenBrainz pour le compte public « rob ». Le classement se met à jour au chargement de la page.</p>
+        </div>
+        <div class="apiibfo">
+            <div id="graphique-artistes" class="graphique-artistes" role="status" tabindex="-1">
+                Chargement des artistes depuis ListenBrainz…
+            </div>
+            <p class="api-sources">
+                <strong>Sources :</strong>
+                <a href="https://listenbrainz.org/" target="_blank" rel="noopener noreferrer">ListenBrainz</a>
+                · <a href="https://api.listenbrainz.org/1/user/rob/listens?count=50" target="_blank"
+                    rel="noopener noreferrer">API des 50 dernières écoutes du compte rob</a>
+                · <a href="https://listenbrainz.readthedocs.io/" target="_blank" rel="noopener noreferrer">Documentation
+                    de l’API</a>
+            </p>
+        </div>
+    </section>
+    </main>
+    <footer class="pied-page" aria-label="Pied de page Data'Sound">
+        <div class="pied-page-contenu">
+            <div class="pied-page-identite">
+                <a class="logo logo-pied-page" href="#top">
+                    <img src="vynil.png" alt="">
+                    <span>Data'Sound</span>
+                </a>
+                <p>Une datavisualisation étudiante sur l’évolution des supports et des usages musicaux.</p>
+            </div>
+            <nav class="pied-page-nav" aria-label="Liens du pied de page">
+                <a href="#graphique-supports">Chronologie des supports</a>
+                <a href="#graphique-ecoutes">Écoutes par heure</a>
+                <a href="#titre-formats">Familles de formats</a>
+                <a href="#titre-artistes">Artistes écoutés</a>
+                <a id="lien-mentions-legales" class="mentions-legales-trigger" href="#fenetre-mentions-legales"
+                    aria-haspopup="dialog" aria-controls="fenetre-mentions-legales">Mentions légales</a>
+            </nav>
+            <div class="pied-page-bas">
+                <span>Data'Sound · Projet étudiant</span>
+                <a href="#top">Retour en haut de page</a>
+            </div>
+        </div>
+    </footer>
+    <div class="modale-mentions" id="fenetre-mentions-legales" role="dialog" aria-modal="true"
+        aria-labelledby="titre-mentions-legales" hidden>
+        <div class="modale-mentions-contenu">
+            <header class="modale-mentions-entete">
+                <h2 id="titre-mentions-legales">Mentions légales et données</h2>
+                <button class="modale-mentions-fermer" type="button" aria-label="Fermer les mentions légales">
+                    Fermer <span aria-hidden="true">×</span>
+                </button>
+            </header>
+            <div class="modale-mentions-texte">
+                <h3>Édition du site</h3>
+                <p>Data'Sound est un projet étudiant de datavisualisation à visée pédagogique et informative.</p>
+
+                <h3>Données et transparence</h3>
+                <p>Les repères historiques sont compilés dans <a href="infos.json">infos.json</a>. Les graphiques
+                    d’écoute utilisent les données publiques de ListenBrainz.</p>
+                <p>Les données historiques sont indicatives. Projet étudiant à visée pédagogique.</p>
+
+                <h3>Sources des données</h3>
+                <p>Les écoutes présentées proviennent de l’API publique ListenBrainz et du compte « rob ». Les
+                    périodes de popularité historiques ne constituent pas des parts de marché.</p>
+
+                <h3>Confidentialité</h3>
+                <p>Ce site ne crée pas de compte et ne stocke pas de données personnelles. Le chargement de la police,
+                    de D3.js et des écoutes contacte respectivement Google Fonts, jsDelivr et ListenBrainz. Ces services
+                    peuvent recevoir des données techniques de connexion ; consulte leurs politiques de confidentialité
+                    pour plus d’informations.</p>
+
+                <h3>Propriété intellectuelle</h3>
+                <p>Les noms de marques et les contenus cités appartiennent à leurs titulaires respectifs. Les données
+                    sont présentées dans le cadre d’un projet étudiant.</p>
+            </div>
+        </div>
+    </div>
+    <script src="animation.js"></script>
+    <script src="mentions-legales.js"></script>
+    <script src="tooltip.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
     <script src="dataviz.js"></script>
     <script src="data.js"></script>

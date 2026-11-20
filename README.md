@@ -1,43 +1,31 @@
-# Visualisation de Données Musique - ListenBrainz
+# Data'Sound
 
-Ce projet est une application web de visualisation de données (DataViz) réalisée dans le cadre du BUT MMI (Métiers du Multimédia et de l'Internet). Elle permet d'analyser l'évolution temporelle des écoutes musicales à partir des données publiques fournies par l'API ListenBrainz.
+Data'Sound est un projet étudiant de datavisualisation consacré à l’évolution des supports musicaux et aux habitudes d’écoute. La page rassemble quatre graphiques interactifs : une chronologie historique, les écoutes par heure, le nombre de formats par famille et les artistes les plus présents dans les écoutes récentes.
 
-## Table des matières
+## Données et sources
 
-- [Présentation](#présentation)
-- [Fonctionnalités](#fonctionnalités)
-- [Technologies utilisées](#technologies-utilisées)
-- [Source des données](#source-des-données)
-- [Installation et utilisation](#installation-et-utilisation)
-- [Structure du projet](#structure-du-projet)
+- `infos.json` regroupe des repères historiques indicatifs sur les supports, les appareils et les modes de distribution. Les sources documentaires sont indiquées sous les graphiques concernés.
+- L’API publique ListenBrainz fournit les 50 dernières écoutes du compte `rob`, utilisées pour les graphiques horaires et le classement des artistes.
+- Les infobulles donnent des précisions sur les éléments survolés. Elles sont également accessibles au clavier.
+- Le lien « Mentions légales » du pied de page ouvre au clic une fenêtre contenant les informations légales, la transparence des données et la confidentialité ; elle se ferme avec Échap ou son bouton de fermeture.
+- Un lien d’évitement facilite l’accès au contenu, les graphiques peuvent être parcourus au clavier et le bouton de la page d’accueil permet d’arrêter ou de relancer la rotation du vinyle.
+- La rotation du vinyle démarre automatiquement, même si le système demande de réduire les animations ; le bouton permet de l’arrêter ou de la relancer.
 
-## Présentation
+Les repères de popularité sont estimatifs et ne représentent pas des parts de marché. Les heures d’écoute sont affichées selon le fuseau horaire de l’appareil qui consulte la page.
 
-L'application récupère l'historique d'écoute horodaté d'un utilisateur et transforme ces données brutes en graphiques interactifs. L'objectif est d'observer les habitudes d'écoute au fil du temps (répartition par heure de la journée, évolution mensuelle ou classement des artistes).
+## Technologies
 
-## Fonctionnalités
+- HTML et CSS
+- JavaScript (Fetch API)
+- D3.js pour les graphiques
+- ListenBrainz pour les données d’écoute publiques
 
-- Récupération en temps réel des données via l'API REST de ListenBrainz.
-- Conversion des timestamps UNIX en objets Date exploitables en JavaScript.
-- Représentation graphique des habitudes d'écoute à l'aide de Chart.js.
-- Interface responsive optimisée pour les différents écrans.
+## Lancer le projet
 
-## Technologies utilisées
+La page doit être servie via un serveur HTTP local pour permettre le chargement de `infos.json` et de la feuille de style. Par exemple, avec Python installé :
 
-- HTML5 / CSS3
-- JavaScript (ES6+, Fetch API)
-- Chart.js (Bibliothèque de DataViz)
+```bash
+python -m http.server 8000
+```
 
-## Source des données
-
-Les données sont issues de la fondation MetaBrainz :
-
-- Site web : https://listenbrainz.org/
-- Documentation de l'API : https://listenbrainz.readthedocs.io/
-- Endpoint principal utilisé : `https://api.listenbrainz.org/1/user/{username}/listens`
-
-## Installation et utilisation
-
-1. Cloner le dépôt sur votre machine locale :
-   ```bash
-   git clone [https://github.com/votre-compte/votre-projet.git](https://github.com/votre-compte/votre-projet.git)
+Ouvrir ensuite `http://localhost:8000` dans un navigateur. Les graphiques ListenBrainz nécessitent une connexion Internet.
