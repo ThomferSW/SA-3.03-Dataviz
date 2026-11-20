@@ -1,4 +1,4 @@
-data = {
+{
   "metadata": {
     "title": "Évolution des supports et modes d'écoute de la musique",
     "subtitle": "Repères historiques de 1877 à 2026",
@@ -163,7 +163,7 @@ data = {
       "introduced": 2000,
       "popular_from": 2010,
       "peak_period": "2015-2026",
-      "decline_period": None,
+      "decline_period": null,
       "status_2026": "usage dominant dans de nombreux marchés",
       "description": "Écoute à la demande via Internet sans posséder une copie locale permanente de chaque titre.",
       "milestones": [{"year": 2001, "event": "Développement des premiers services de musique en ligne à la demande."}, {"year": 2008, "event": "Lancement de Spotify en Europe."}, {"year": 2015, "event": "Le streaming prend une place centrale dans les revenus de la musique enregistrée."}]
@@ -176,7 +176,7 @@ data = {
       "introduced": 2007,
       "popular_from": 2010,
       "peak_period": "2015-2026",
-      "decline_period": None,
+      "decline_period": null,
       "status_2026": "usage courant",
       "description": "Le smartphone devient un appareil central pour écouter des fichiers locaux et des services de streaming.",
       "milestones": [{"year": 2007, "event": "Lancement du premier iPhone."}, {"year": 2008, "event": "Développement des applications mobiles de musique en streaming."}]
@@ -189,7 +189,7 @@ data = {
       "introduced": 2014,
       "popular_from": 2017,
       "peak_period": "2020-2026",
-      "decline_period": None,
+      "decline_period": null,
       "status_2026": "toujours en développement",
       "description": "Écoute de musique via des enceintes connectées et commande vocale, souvent liées à un service de streaming.",
       "milestones": [{"year": 2014, "event": "Lancement d'Amazon Echo."}, {"year": 2017, "event": "Les assistants vocaux se diffusent davantage dans les foyers."}]
@@ -223,9 +223,3 @@ data = {
     {"name": "Spotify", "url": "https://newsroom.spotify.com/company-info/", "use": "Repères sur le lancement et l'histoire de Spotify."}
   ]
 }
-
-json_path = "/mnt/data/evolution_supports_musicaux_1877_2026.json"
-with open(json_path, "w", encoding="utf-8") as f:
-    json.dump(data, f, ensure_ascii=False, indent=2)
-
-print(json_path)

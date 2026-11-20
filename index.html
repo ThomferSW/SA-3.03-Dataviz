@@ -1,64 +1,116 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
-  <meta charset="UTF-8">
-  <title>DataViz Musique MMI - ListenBrainz</title>
-  <!-- Chargement de Chart.js via CDN -->
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Data'sound</title>
 </head>
+
 <body>
 
-  <h2>Évolution des écoutes au fil de la journée</h2>
-  <!-- Emplacement du graphique -->
-  <div style="width: 800px; margin: auto;">
-    <canvas id="musicChart"></canvas>
-  </div>
+    <header id="top">
+        <div class="navbar">
+            <a class="logo" href="#top" aria-label="Retour en haut de page">
+                <img src="vynil.png" alt="">
+                <span>Data'Sound</span>
+            </a>
+            <ul class="nav">
+                <li><a href="index.html">Data'Sound</a></li>
+                <li><a href="#">La musique</a></li>
+                <li><a href="#">À propos</a></li>
+            </ul>
+        </div>
+    </header>
 
-  <script>
-    async function initDataViz() {
-      // 1. Récupération des données depuis l'API officielle ListenBrainz
-      const username = 'rob'; // Utilisateur de test avec beaucoup d'écoutes
-      const response = await fetch(`https://api.listenbrainz.org/1/user/${username}/listens?count=100`);
-      const data = await response.json();
+    <section class="info">
+        <div class="infotext">
+            <h1>L'évolution des support musicaux depuis 1880...</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore mollitia excepturi obcaecati, modi
+                tenetur fuga nemo quas quod magni eos. Explicabo similique aliquam incidunt officiis sunt voluptatibus
+                ea itaque voluptate? Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum a dignissimos quos
+                velit quidem nam consectetur earum illum vero aliquam, quis explicabo ut pariatur excepturi cumque
+                aliquid accusamus placeat maxime?</p>
+        </div>
+        <div class="infoimg" role="img"
+            aria-label="Un disque vinyle tourne tandis que le bras de lecture se pose dessus">
+            <svg viewBox="0 0 480 360" aria-hidden="true" focusable="false">
+                <rect width="480" height="360" rx="24" fill="var(--couleur-vert-olive)" />
+                <circle cx="190" cy="180" r="146" fill="var(--couleur-vinyle)" />
+                <g transform="translate(190 180)">
+                    <g class="vinyle-rotation">
+                        <circle r="137" fill="var(--couleur-vinyle)" stroke="var(--couleur-sillons)" stroke-width="2" />
+                        <circle r="126" fill="none" stroke="var(--couleur-sillons)" stroke-width="2" />
+                        <circle r="116" fill="none" stroke="var(--couleur-sillons)" stroke-width="2" />
+                        <circle r="106" fill="none" stroke="var(--couleur-sillons)" stroke-width="2" />
+                        <circle r="96" fill="none" stroke="var(--couleur-sillons)" stroke-width="2" />
+                        <circle r="86" fill="none" stroke="var(--couleur-sillons)" stroke-width="2" />
+                        <path d="M 0 -133 A 133 133 0 0 1 94 -94" fill="none" stroke="var(--couleur-creme)"
+                            stroke-width="3" stroke-linecap="round" />
+                        <circle r="35" fill="var(--couleur-corail)" />
+                        <circle cx="8" cy="-23" r="3" fill="var(--couleur-vert-olive)" />
+                        <circle cx="-11" cy="13" r="2" fill="var(--couleur-creme)" />
+                        <circle r="5" fill="var(--couleur-vinyle)" />
+                    </g>
+                </g>
+                <circle cx="365" cy="54" r="25" fill="var(--couleur-vert-olive)" stroke="var(--couleur-creme)"
+                    stroke-width="4" />
+                <g class="bras-lecture">
+                    <path d="M365 54 L278 105" fill="none" stroke="var(--couleur-creme)" stroke-width="12"
+                        stroke-linecap="round" />
+                    <path d="M365 54 L278 105" fill="none" stroke="var(--couleur-vert-olive)" stroke-width="4"
+                        stroke-linecap="round" />
+                    <path d="M278 105 L270 119 L287 111 Z" fill="var(--couleur-corail)" />
+                    <circle cx="365" cy="54" r="8" fill="var(--couleur-corail)" />
+                </g>
+            </svg>
+        </div>
+    </section>
 
-      // 2. Traitement direct des données
-      const listens = data.payload.listens;
-
-      // Initialiser un tableau de 24 heures (de 0h à 23h) rempli de 0
-      const hoursCount = new Array(24).fill(0);
-
-      // Compter combien de morceaux ont été écoutés à chaque heure
-      listens.forEach(item => {
-        const date = new Date(item.listened_at * 1000);
-        const hour = date.getHours();
-        hoursCount[hour]++;
-      });
-
-      // 3. Injecter les données directes dans Chart.js
-      const ctx = document.getElementById('musicChart').getContext('2d');
-      new Chart(ctx, {
-        type: 'bar',
-        data: {
-          labels: Array.from({ length: 24 }, (_, i) => `${i}h`), // ['0h', '1h', ..., '23h']
-          datasets: [{
-            label: 'Nombre d\'écoutes par heure',
-            data: hoursCount, // Tes données traitées
-            backgroundColor: 'rgba(75, 192, 192, 0.6)',
-            borderColor: 'rgba(75, 192, 192, 1)',
-            borderWidth: 1
-          }]
-        },
-        options: {
-          scales: {
-            y: { beginAtZero: true }
-          }
-        }
-      });
-    }
-
-    // Lancer la visualisation au chargement de la page
-    initDataViz();
-  </script>
-
+    <section class="datainfo">
+        <div class="datagraph">
+            <div id="graphique-supports" class="graphique-supports" role="status">Chargement du graphique…</div>
+            <p id="sources-dataviz" class="sources-dataviz">
+                <strong>Sources :</strong> chargement des références…
+            </p>
+        </div>
+        <div class="datatext">
+            <h2>Tout ça à bine changé &nbsp;!</h2>
+            <p>Chaque ligne correspond à un support. Lis l’axe des années de gauche à droite : le point corail indique
+                son apparition, la barre colorée sa période de popularité estimée et le contour corail un éventuel
+                regain d’intérêt. La légende précise la catégorie de chaque support.</p>
+            <p id="dataviz-methodologie" class="dataviz-methodologie">Les périodes de popularité sont indicatives et ne
+                représentent pas des parts de marché.</p>
+        </div>
+    </section>
+    <section class="apidatainfos">
+        <div class="apiinfotext">
+            <h2>À quelles heures écoute-t-on le plus de musique&nbsp;?</h2>
+            <p>Chaque barre représente le nombre d’écoutes enregistrées pour une heure de la journée. Le graphique
+                utilise les 50 dernières écoutes du compte public « rob »; les heures suivent le fuseau horaire de
+                l’appareil qui affiche la page.</p>
+        </div>
+        <div class="apiibfo">
+            <div id="graphique-ecoutes" class="graphique-ecoutes" role="status">
+                Chargement des écoutes depuis ListenBrainz…
+            </div>
+            <p class="api-sources">
+                <strong>Sources :</strong>
+                <a href="https://listenbrainz.org/" target="_blank" rel="noopener noreferrer">Site web ListenBrainz</a>
+                ·
+                <a href="https://listenbrainz.readthedocs.io/" target="_blank" rel="noopener noreferrer">
+                    Documentation de l’API
+                </a>
+            </p>
+        </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+    <script src="dataviz.js"></script>
+    <script src="data.js"></script>
 </body>
+
 </html>
