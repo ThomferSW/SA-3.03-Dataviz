@@ -37,7 +37,7 @@
 
         sources.forEach((source, index) => {
             if (index > 0) {
-                sourcesElement.append(" · ");
+                sourcesElement.append(", ");
             }
 
             const lien = document.createElement("a");

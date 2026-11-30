@@ -368,7 +368,6 @@ html {
     color: var(--couleur-creme);
     background: var(--couleur-vert-foret);
     border: 1px solid rgba(243, 236, 219, 0.28);
-    border-left: 4px solid var(--couleur-corail);
     border-radius: 12px;
     box-shadow: 0 12px 30px rgba(17, 17, 17, 0.28);
     font-size: 0.85rem;
