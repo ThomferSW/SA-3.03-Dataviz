@@ -1,67 +1,55 @@
 (() => {
-    const liens = Array.from(document.querySelectorAll(".mentions-legales-trigger"));
-    const modale = document.getElementById("fenetre-mentions-legales");
-    const boutonFermer = modale?.querySelector(".modale-mentions-fermer");
+    function initialiserModale(selecteurLiens, idModale) {
+        const liens = Array.from(document.querySelectorAll(selecteurLiens));
+        const modale = document.getElementById(idModale);
+        const boutonFermer = modale?.querySelector(".fenetre-modale-fermer");
 
-    if (liens.length === 0 || !modale || !boutonFermer) {
-        return;
-    }
-
-    let lienDeclencheur;
-
-    function ouvrir() {
-        if (modale.hidden) {
-            lienDeclencheur = document.activeElement;
-            modale.hidden = false;
-            document.body.classList.add("modale-ouverte");
-            boutonFermer.focus();
-        }
-    }
-
-    function fermer() {
-        if (modale.hidden) {
+        if (liens.length === 0 || !modale || !boutonFermer) {
             return;
         }
 
-        modale.hidden = true;
-        document.body.classList.remove("modale-ouverte");
-        lienDeclencheur?.focus();
-    }
+        let lienDeclencheur;
 
-    liens.forEach((lien) => {
-        lien.addEventListener("click", (event) => {
-            event.preventDefault();
-            ouvrir();
-        });
-    });
-    boutonFermer.addEventListener("click", fermer);
-
-    document.addEventListener("keydown", (event) => {
-        if (modale.hidden) {
-            return;
-        }
-
-        if (event.key === "Escape") {
-            fermer();
-            return;
-        }
-
-        if (event.key === "Tab") {
-            const elements = Array.from(modale.querySelectorAll("a[href], button:not([disabled])"));
-            const premier = elements[0];
-            const dernier = elements[elements.length - 1];
-            const indexActif = elements.indexOf(document.activeElement);
-
-            if (indexActif === -1) {
-                event.preventDefault();
-                (event.shiftKey ? dernier : premier).focus();
-            } else if (event.shiftKey && indexActif === 0) {
-                event.preventDefault();
-                dernier.focus();
-            } else if (!event.shiftKey && indexActif === elements.length - 1) {
-                event.preventDefault();
-                premier.focus();
+        function ouvrir(lien) {
+            if (!modale.open) {
+                lienDeclencheur = lien;
+                document.body.classList.add("modale-ouverte");
+                modale.showModal();
+                boutonFermer.focus();
             }
         }
-    });
+
+        function fermer() {
+            if (!modale.open) {
+                return;
+            }
+
+            modale.close();
+            document.body.classList.remove("modale-ouverte");
+            lienDeclencheur?.focus();
+            lienDeclencheur = null;
+        }
+
+        liens.forEach((lien) => {
+            lien.addEventListener("click", (event) => {
+                event.preventDefault();
+                ouvrir(lien);
+            });
+        });
+        boutonFermer.addEventListener("click", fermer);
+
+        modale.addEventListener("cancel", (event) => {
+            event.preventDefault();
+            fermer();
+        });
+
+        modale.addEventListener("click", (event) => {
+            if (event.target === modale) {
+                fermer();
+            }
+        });
+    }
+
+    initialiserModale(".mentions-legales-trigger", "fenetre-mentions-legales");
+    initialiserModale(".a-propos-trigger", "fenetre-a-propos");
 })();

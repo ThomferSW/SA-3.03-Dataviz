@@ -708,7 +708,7 @@ html {
     transition: color 150ms ease, text-decoration-color 150ms ease;
 }
 
-.modale-mentions[hidden] {
+.fenetre-modale:not([open]) {
     display: none;
 }
 
@@ -716,18 +716,32 @@ html {
     overflow: hidden;
 }
 
-.modale-mentions {
+.fenetre-modale {
     position: fixed;
     z-index: 50;
     inset: 0;
-    display: grid;
-    place-items: center;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
     overflow-y: auto;
     padding: 16px;
+    color: var(--couleur-vert-foret);
+    background: transparent;
+    border: 0;
+}
+
+.fenetre-modale[open] {
+    display: grid;
+    place-items: center;
+}
+
+.fenetre-modale::backdrop {
     background: rgba(17, 17, 17, 0.68);
 }
 
-.modale-mentions-contenu {
+.fenetre-modale-contenu {
     display: flex;
     flex-direction: column;
     width: min(760px, 100%);
@@ -740,7 +754,7 @@ html {
     box-shadow: 0 24px 70px rgba(17, 17, 17, 0.34);
 }
 
-.modale-mentions-entete {
+.fenetre-modale-entete {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -749,11 +763,11 @@ html {
     border-bottom: 1px solid var(--couleur-bordure);
 }
 
-.modale-mentions-entete h2 {
+.fenetre-modale-entete h2 {
     font-size: clamp(1.3rem, 3vw, 1.8rem);
 }
 
-.modale-mentions-fermer {
+.fenetre-modale-fermer {
     display: inline-flex;
     align-items: center;
     gap: 10px;
@@ -768,38 +782,47 @@ html {
     cursor: pointer;
 }
 
-.modale-mentions-fermer span {
+.fenetre-modale-fermer span {
     color: var(--couleur-corail);
     font-size: 1.3rem;
     line-height: 1;
 }
 
-.modale-mentions-fermer:focus-visible {
+.fenetre-modale-fermer:focus-visible {
     outline: 2px solid var(--couleur-vert-foret);
     outline-offset: 3px;
 }
 
-.modale-mentions-texte {
+.fenetre-modale-texte {
     overflow-y: auto;
     padding: 8px clamp(20px, 4vw, 36px) 28px;
 }
 
-.modale-mentions-texte h3 {
+.fenetre-modale-texte h3 {
     margin-top: 22px;
     font-size: 1.08rem;
 }
 
-.modale-mentions-texte p {
+.fenetre-modale-texte p,
+.fenetre-modale-texte ul {
     margin-top: 8px;
     line-height: 1.7;
 }
 
-.modale-mentions-texte a {
+.fenetre-modale-texte ul {
+    padding-left: 1.25rem;
+}
+
+.fenetre-modale-texte li + li {
+    margin-top: 8px;
+}
+
+.fenetre-modale-texte a {
     color: var(--couleur-vert-foret);
     text-underline-offset: 3px;
 }
 
-.modale-mentions-texte a:focus-visible {
+.fenetre-modale-texte a:focus-visible {
     outline: 2px solid var(--couleur-vert-foret);
     outline-offset: 3px;
 }
@@ -939,26 +962,26 @@ html {
         flex-direction: column;
     }
 
-    .modale-mentions {
+    .fenetre-modale {
         padding: 10px;
     }
 
-    .modale-mentions-contenu {
+    .fenetre-modale-contenu {
         max-height: calc(100vh - 20px);
         border-radius: 16px;
     }
 
-    .modale-mentions-entete {
+    .fenetre-modale-entete {
         gap: 12px;
         padding: 16px;
     }
 
-    .modale-mentions-fermer {
+    .fenetre-modale-fermer {
         padding: 8px 10px;
         font-size: 0.85rem;
     }
 
-    .modale-mentions-texte {
+    .fenetre-modale-texte {
         padding: 4px 16px 22px;
     }
 

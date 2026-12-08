@@ -29,3 +29,13 @@ python -m http.server 8000
 ```
 
 Ouvrir ensuite `http://localhost:8000` dans un navigateur. Les graphiques ListenBrainz nécessitent une connexion Internet.
+
+## Publier sur GitHub Pages
+
+Le workflow GitHub Actions du dépôt publie automatiquement le site à chaque envoi sur la branche `main`. Pour l’activer :
+
+1. Dans les paramètres du dépôt, ouvrir **Pages**.
+2. Dans **Build and deployment**, choisir **GitHub Actions** comme source.
+3. Envoyer les modifications sur `main`, puis vérifier la réussite du workflow **Deploy to GitHub Pages** dans l’onglet **Actions**.
+
+Le site sera disponible à l’adresse `https://thomfersw.github.io/SA-3.03-Dataviz/`. Le workflow peut aussi être lancé manuellement depuis **Actions** avec **Run workflow**. Le site étant statique, aucune étape de compilation n’est nécessaire.

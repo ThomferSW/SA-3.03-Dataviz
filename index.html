@@ -279,6 +279,8 @@
                 <a href="#graphique-ecoutes">Écoutes par heure</a>
                 <a href="#titre-formats">Familles de formats</a>
                 <a href="#titre-artistes">Artistes écoutés</a>
+                <a class="a-propos-trigger" href="#fenetre-a-propos" aria-haspopup="dialog"
+                    aria-controls="fenetre-a-propos">À propos</a>
                 <a id="lien-mentions-legales" class="mentions-legales-trigger" href="#fenetre-mentions-legales"
                     aria-haspopup="dialog" aria-controls="fenetre-mentions-legales">Mentions légales</a>
             </nav>
@@ -288,16 +290,15 @@
             </div>
         </div>
     </footer>
-    <div class="modale-mentions" id="fenetre-mentions-legales" role="dialog" aria-modal="true"
-        aria-labelledby="titre-mentions-legales" hidden>
-        <div class="modale-mentions-contenu">
-            <header class="modale-mentions-entete">
+    <dialog class="fenetre-modale" id="fenetre-mentions-legales" aria-labelledby="titre-mentions-legales">
+        <div class="fenetre-modale-contenu">
+            <header class="fenetre-modale-entete">
                 <h2 id="titre-mentions-legales">Mentions légales et données</h2>
-                <button class="modale-mentions-fermer" type="button" aria-label="Fermer les mentions légales">
+                <button class="fenetre-modale-fermer" type="button" aria-label="Fermer les mentions légales">
                     Fermer <span aria-hidden="true">×</span>
                 </button>
             </header>
-            <div class="modale-mentions-texte">
+            <div class="fenetre-modale-texte">
                 <h3>Édition du site</h3>
                 <p>Data'Sound est un projet étudiant de datavisualisation à visée pédagogique et informative.</p>
 
@@ -321,7 +322,28 @@
                     sont présentées dans le cadre d’un projet étudiant.</p>
             </div>
         </div>
-    </div>
+    </dialog>
+    <dialog class="fenetre-modale" id="fenetre-a-propos" aria-labelledby="titre-a-propos">
+        <div class="fenetre-modale-contenu">
+            <header class="fenetre-modale-entete">
+                <h2 id="titre-a-propos">À propos de Data'Sound</h2>
+                <button class="fenetre-modale-fermer" type="button" aria-label="Fermer la fenêtre À propos">
+                    Fermer <span aria-hidden="true">×</span>
+                </button>
+            </header>
+            <div class="fenetre-modale-texte">
+                <p>Data'Sound est un projet étudiant de datavisualisation sur l’évolution des supports musicaux et
+                    des habitudes d’écoute.</p>
+                <h3>Équipe du projet</h3>
+                <ul>
+                    <li><strong>Thomas</strong> — <a href="https://github.com/ThomferSW">Profil GitHub : @ThomferSW</a></li>
+                    <li><strong>Noa</strong> — <a href="https://github.com/nw1st">Profil GitHub : @nw1st</a></li>
+                </ul>
+                <h3>Code source</h3>
+                <p><a href="https://github.com/ThomferSW/SA-3.03-Dataviz">Dépôt GitHub du projet Data'Sound</a></p>
+            </div>
+        </div>
+    </dialog>
     <script src="navigation.js"></script>
     <script src="animation.js"></script>
     <script src="mentions-legales.js"></script>
