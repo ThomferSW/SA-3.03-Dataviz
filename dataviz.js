@@ -90,7 +90,9 @@
 
         methodologyElement.textContent = data.metadata.methodology;
         afficherSources(data.sources);
-        graphElement.removeAttribute("role");
+        graphElement.setAttribute("role", "region");
+        graphElement.setAttribute("aria-labelledby", "titre-supports");
+        graphElement.setAttribute("aria-describedby", "description-supports dataviz-methodologie");
 
         function dessiner() {
             const largeur = Math.max(240, Math.floor(graphElement.clientWidth));
@@ -125,7 +127,7 @@
                 .text("Chronologie des supports musicaux");
             svg.append("desc")
                 .attr("id", "description-svg-supports")
-                .text("Chaque ligne présente un support. Le point corail indique son apparition, la barre colorée sa période de popularité estimée et le contour corail un regain d'intérêt.");
+                .text(`Chronologie de ${items.length} supports entre ${debut} et ${fin}. Pour chaque support, le point indique l’année d’apparition, la barre colorée la période de popularité estimée et son contour un éventuel regain d’intérêt.`);
 
             svg.append("text")
                 .attr("class", "titre-graphique")

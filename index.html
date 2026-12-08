@@ -9,24 +9,30 @@
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="vynil.png" />
-    <title>Data'sound</title>
+    <title>Data'Sound — Supports musicaux et habitudes d’écoute</title>
 </head>
 
 <body>
 
+    <a class="skip-link" href="#contenu-principal">Aller au contenu</a>
     <header id="top">
-        <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
         <div class="navbar">
             <a class="logo" href="#top" aria-label="Retour en haut de page">
                 <img src="vynil.png" alt="">
                 <span>Data'Sound</span>
             </a>
             <nav aria-label="Navigation principale">
-                <ul class="nav">
-                    <li><a href="#graphique-supports">La chronologie</a></li>
-                    <li><a href="#graphique-ecoutes">Les écoutes</a></li>
-                    <li><a href="#lien-mentions-legales">À propos</a></li>
-                </ul>
+                <details class="menu-graphiques" id="menu-graphiques">
+                    <summary aria-controls="liste-graphiques">Les datavisualisations</summary>
+                    <ul class="nav" id="liste-graphiques">
+                        <li><a href="#graphique-supports">Évolution des supports musicaux</a></li>
+                        <li><a href="#graphique-ecoutes">Écoutes par heure locale</a></li>
+                        <li><a href="#graphique-formats">Formats musicaux recensés par famille</a></li>
+                        <li><a href="#graphique-artistes">Artistes les plus présents dans les écoutes récentes</a></li>
+                    </ul>
+                </details>
+                <a class="lien-mentions-principal mentions-legales-trigger" href="#fenetre-mentions-legales"
+                    aria-haspopup="dialog" aria-controls="fenetre-mentions-legales">Mentions légales</a>
             </nav>
         </div>
     </header>
@@ -92,20 +98,20 @@
             </p>
         </div>
         <div class="datatext">
-            <h2 id="titre-supports">Tout ça a bien changé&nbsp;!</h2>
-            <p>Chaque ligne correspond à un support. Lis l’axe des années de gauche à droite : le point corail indique
-                son apparition, la barre colorée sa période de popularité estimée et le contour corail un éventuel
-                regain d’intérêt. La légende précise la catégorie de chaque support.</p>
+            <h2 id="titre-supports">Évolution des supports musicaux</h2>
+            <p id="description-supports">Chaque ligne représente un support. Le point corail indique son année
+                d’apparition, la barre colorée sa période de popularité estimée et son contour corail un éventuel
+                regain d’intérêt. La légende précise la famille du support.</p>
             <p id="dataviz-methodologie" class="dataviz-methodologie">Les périodes de popularité sont indicatives et ne
                 représentent pas des parts de marché.</p>
         </div>
     </section>
     <section class="apidatainfos" aria-labelledby="titre-ecoutes">
         <div class="apiinfotext">
-            <h2 id="titre-ecoutes">À quelles heures écoute-t-on le plus de musique&nbsp;?</h2>
-            <p>Chaque barre représente le nombre d’écoutes enregistrées pour une heure de la journée. Le graphique
-                utilise les 50 dernières écoutes du compte public « rob »; les heures suivent le fuseau horaire de
-                l’appareil qui affiche la page.</p>
+            <h2 id="titre-ecoutes">Écoutes par heure locale</h2>
+            <p id="description-ecoutes">Chaque barre indique le nombre d’écoutes enregistrées à cette heure parmi les
+                50 dernières écoutes du compte public « rob ». Les heures sont celles du fuseau horaire de l’appareil
+                qui consulte la page.</p>
         </div>
         <div class="apiibfo">
             <div id="graphique-ecoutes" class="graphique-ecoutes" role="status" tabindex="-1">
@@ -122,9 +128,9 @@
             </p>
         </div>
     </section>
-    <section class="datainfo" aria-labelledby="description-formats">
+    <section class="datainfo" aria-labelledby="titre-formats">
         <div class="datagraph">
-            <h2 class="titre-section-graphique" id="titre-formats">Les formats de musique recensés</h2>
+            <p class="titre-section-graphique" aria-hidden="true">Éléments recensés par famille</p>
             <div id="graphique-formats" class="graphique-formats" role="status" tabindex="-1">
                 Chargement des données…
             </div>
@@ -140,19 +146,20 @@
             </p>
         </div>
         <div class="datatext">
-            <h2 id="description-formats">Quels types de formats ont marqué l’écoute&nbsp;?</h2>
-            <p>Ce graphique compte les éléments du jeu de données selon leur famille : supports physiques, appareils
-                de lecture ou modes de distribution numérique. Une même famille rassemble des technologies et des
-                périodes différentes.</p>
+            <h2 id="titre-formats">Formats musicaux recensés par famille</h2>
+            <p id="description-formats">Le graphique compte les éléments présents dans le jeu de données : supports
+                physiques, appareils de lecture et modes de distribution numérique. Une famille peut réunir des
+                technologies et des périodes différentes.</p>
             <p class="dataviz-methodologie">Il s’agit d’un classement des repères présentés dans le fichier JSON, pas
                 d’une mesure des ventes ou de la popularité.</p>
         </div>
     </section>
     <section class="apidatainfos" aria-labelledby="titre-artistes">
         <div class="apiinfotext">
-            <h2 id="titre-artistes">Quels artistes apparaissent le plus dans ces écoutes&nbsp;?</h2>
-            <p>Les artistes sont classés selon leur nombre d’apparitions dans les 50 dernières écoutes renvoyées par
-                ListenBrainz pour le compte public « rob ». Le classement se met à jour au chargement de la page.</p>
+            <h2 id="titre-artistes">Artistes les plus présents dans les écoutes récentes</h2>
+            <p id="description-artistes">Le classement présente jusqu’à huit artistes, triés par nombre d’apparitions
+                parmi les 50 dernières écoutes du compte public « rob », fournies par ListenBrainz. Il est actualisé
+                au chargement de la page.</p>
         </div>
         <div class="apiibfo">
             <div id="graphique-artistes" class="graphique-artistes" role="status" tabindex="-1">
@@ -169,7 +176,7 @@
         </div>
     </section>
     </main>
-    <footer class="pied-page" aria-label="Pied de page Data'Sound">
+    <footer class="pied-page" id="pied-page" aria-label="Pied de page Data'Sound">
         <div class="pied-page-decor" aria-hidden="true">
             <svg viewBox="0 0 160 92">
                 <g stroke="var(--couleur-creme)" stroke-linecap="round" stroke-linejoin="round">
@@ -315,6 +322,7 @@
             </div>
         </div>
     </div>
+    <script src="navigation.js"></script>
     <script src="animation.js"></script>
     <script src="mentions-legales.js"></script>
     <script src="tooltip.js"></script>

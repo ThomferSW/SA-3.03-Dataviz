@@ -28,7 +28,7 @@ async function fetchTimeData() {
         return {
             hour: date.getHours(),
             artist: track.artist_name || "Artiste non renseigné",
-            track: track.track_name || "Titre non renseigné"
+            track: track.track_name || track.mbid_mapping?.recording_name || "Titre non renseigné"
         };
     });
 }
@@ -66,7 +66,9 @@ function drawTimeChart(listens) {
             .range([height - marge.bottom, marge.top]);
 
         graphElement.replaceChildren();
-        graphElement.removeAttribute("role");
+        graphElement.setAttribute("role", "region");
+        graphElement.setAttribute("aria-labelledby", "titre-ecoutes");
+        graphElement.setAttribute("aria-describedby", "description-ecoutes");
 
         const svg = d3.select(graphElement)
             .append("svg")
@@ -79,7 +81,7 @@ function drawTimeChart(listens) {
             .text("Nombre d’écoutes par heure locale");
         svg.append("desc")
             .attr("id", "description-svg-ecoutes")
-            .text(`Histogramme des ${listens.length} dernières écoutes du compte public ${listenBrainzUsername}, regroupées selon l’heure locale.`);
+            .text(`Histogramme des ${listens.length} dernières écoutes du compte public ${listenBrainzUsername}. Chaque barre indique le nombre d’écoutes à une heure de la journée, selon le fuseau horaire local de l’appareil.`);
 
         svg.append("text")
             .attr("class", "titre-graphique")
@@ -199,7 +201,9 @@ function drawFormatsChart(data) {
             .range([height - marge.bottom, marge.top]);
 
         graphElement.replaceChildren();
-        graphElement.removeAttribute("role");
+        graphElement.setAttribute("role", "region");
+        graphElement.setAttribute("aria-labelledby", "titre-formats");
+        graphElement.setAttribute("aria-describedby", "description-formats dataviz-methodologie");
 
         const svg = d3.select(graphElement)
             .append("svg")
@@ -212,7 +216,7 @@ function drawFormatsChart(data) {
             .text("Nombre d’éléments recensés par famille");
         svg.append("desc")
             .attr("id", "description-svg-formats")
-            .text("Histogramme qui compte les supports physiques, appareils de lecture et modes de distribution numérique présents dans infos.json.");
+            .text(`Nombre d’éléments recensés par famille dans infos.json : ${totaux.map((entry) => `${entry.label}, ${entry.count}`).join("; ")}. Ce comptage ne mesure ni les ventes ni la popularité.`);
         svg.append("text")
             .attr("class", "titre-graphique")
             .attr("x", marge.left)
@@ -331,7 +335,9 @@ function drawArtistsChart(listens) {
             .padding(0.22);
 
         graphElement.replaceChildren();
-        graphElement.removeAttribute("role");
+        graphElement.setAttribute("role", "region");
+        graphElement.setAttribute("aria-labelledby", "titre-artistes");
+        graphElement.setAttribute("aria-describedby", "description-artistes");
 
         const svg = d3.select(graphElement)
             .append("svg")
@@ -344,7 +350,7 @@ function drawArtistsChart(listens) {
             .text("Artistes les plus écoutés parmi les écoutes récentes");
         svg.append("desc")
             .attr("id", "description-svg-artistes")
-            .text(`Classement des artistes présents dans les ${listens.length} dernières écoutes de ${listenBrainzUsername} sur ListenBrainz.`);
+            .text(`Classement des ${artists.length} artistes les plus présents parmi les ${listens.length} dernières écoutes de ${listenBrainzUsername} sur ListenBrainz. Les barres indiquent le nombre d’apparitions, par ordre décroissant.`);
         svg.append("text")
             .attr("class", "titre-graphique")
             .attr("x", compact ? 10 : marge.left)

@@ -1,14 +1,17 @@
 (() => {
-    const lien = document.querySelector(".mentions-legales-trigger");
+    const liens = Array.from(document.querySelectorAll(".mentions-legales-trigger"));
     const modale = document.getElementById("fenetre-mentions-legales");
     const boutonFermer = modale?.querySelector(".modale-mentions-fermer");
 
-    if (!lien || !modale || !boutonFermer) {
+    if (liens.length === 0 || !modale || !boutonFermer) {
         return;
     }
 
+    let lienDeclencheur;
+
     function ouvrir() {
         if (modale.hidden) {
+            lienDeclencheur = document.activeElement;
             modale.hidden = false;
             document.body.classList.add("modale-ouverte");
             boutonFermer.focus();
@@ -22,12 +25,14 @@
 
         modale.hidden = true;
         document.body.classList.remove("modale-ouverte");
-        lien.focus();
+        lienDeclencheur?.focus();
     }
 
-    lien.addEventListener("click", (event) => {
-        event.preventDefault();
-        ouvrir();
+    liens.forEach((lien) => {
+        lien.addEventListener("click", (event) => {
+            event.preventDefault();
+            ouvrir();
+        });
     });
     boutonFermer.addEventListener("click", fermer);
 
