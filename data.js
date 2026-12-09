@@ -1,67 +1,46 @@
-const listenBrainzUsername = "rob";
-const listenBrainzEndpoint = `https://api.listenbrainz.org/1/user/${encodeURIComponent(listenBrainzUsername)}/listens?count=50`;
+
+
 const infobulle = window.creerInfobulleGraphique();
 
-async function fetchTimeData() {
-    const response = await fetch(listenBrainzEndpoint);
+const formatFrancais = d3.formatLocale({
+    decimal: ",",
+    thousands: "\u202f",
+    grouping: [3],
+    currency: ["", ""]
+});
+const formatEntier = formatFrancais.format(",.0f");
+const formatDecimal = formatFrancais.format(",.1f");
 
-    if (!response.ok) {
-        throw new Error(`ListenBrainz a répondu avec le statut ${response.status}.`);
-    }
-
-    const data = await response.json();
-
-    if (!Array.isArray(data.payload?.listens)) {
-        throw new Error("La réponse ListenBrainz ne contient pas la liste des écoutes attendue.");
-    }
-
-    return data.payload.listens.map((listen) => {
-        const listenedAt = Number(listen.listened_at);
-        const date = new Date(listenedAt * 1000);
-
-        if (!Number.isFinite(date.getTime())) {
-            throw new Error("Une écoute ListenBrainz contient une date invalide.");
-        }
-
-        const track = listen.track_metadata || {};
-
-        return {
-            hour: date.getHours(),
-            artist: track.artist_name || "Artiste non renseigné",
-            track: track.track_name || track.mbid_mapping?.recording_name || "Titre non renseigné"
-        };
-    });
-}
-
-function drawTimeChart(listens) {
+function drawTimeChart(json) {
     const graphElement = document.getElementById("graphique-ecoutes");
-
-    if (listens.length === 0) {
-        graphElement.textContent = "Aucune écoute n’a été renvoyée par ListenBrainz.";
-        return;
-    }
+    const donnees = json.data;
 
     const palette = getComputedStyle(document.documentElement);
     const couleurOlive = palette.getPropertyValue("--couleur-vert-olive").trim();
     const couleurCorail = palette.getPropertyValue("--couleur-corail").trim();
     const couleurCreme = palette.getPropertyValue("--couleur-creme").trim();
-    const ecoutesParHeure = d3.range(24).map((hour) => ({
-        hour,
-        count: listens.filter((listen) => listen.hour === hour).length
-    }));
-    const maximum = d3.max(ecoutesParHeure, (entry) => entry.count);
+
+    const series = [
+        { cle: "physical", label: "Physique", couleur: couleurCorail },
+        { cle: "streaming", label: "Streaming", couleur: "#274c8c" },
+        { cle: "downloads", label: "Téléchargements", couleur: couleurOlive },
+        { cle: "performance_rights", label: "Droits d’exécution", couleur: "#d46a9f" },
+        { cle: "synchronisation", label: "Synchronisation", couleur: "#e9b949" }
+    ];
+    const empilement = d3.stack().keys(series.map((s) => s.cle))(donnees);
+    const maximum = d3.max(donnees, (d) => d.total);
 
     function renderChart() {
         const width = Math.max(240, Math.floor(graphElement.clientWidth));
         const compact = width < 500;
-        const marge = { top: 48, right: compact ? 10 : 24, bottom: 60, left: compact ? 46 : 58 };
-        const height = 360;
+        const marge = { top: compact ? 116 : 104, right: compact ? 10 : 24, bottom: 88, left: compact ? 50 : 64 };
+        const height = 440;
         const x = d3.scaleBand()
-            .domain(ecoutesParHeure.map((entry) => entry.hour))
+            .domain(donnees.map((d) => d.year))
             .range([marge.left, width - marge.right])
-            .padding(0.18);
+            .padding(0.16);
         const y = d3.scaleLinear()
-            .domain([0, Math.max(1, maximum)])
+            .domain([0, maximum])
             .nice()
             .range([height - marge.bottom, marge.top]);
 
@@ -78,35 +57,42 @@ function drawTimeChart(listens) {
 
         svg.append("title")
             .attr("id", "titre-svg-ecoutes")
-            .text("Nombre d’écoutes par heure locale");
+            .text("Revenus mondiaux de la musique enregistrée");
         svg.append("desc")
             .attr("id", "description-svg-ecoutes")
-            .text(`Histogramme des ${listens.length} dernières écoutes du compte public ${listenBrainzUsername}. Chaque barre indique le nombre d’écoutes à une heure de la journée, selon le fuseau horaire local de l’appareil.`);
+            .text(`Revenus mondiaux par catégorie, de ${donnees[0].year} à ${donnees[donnees.length - 1].year}, en milliards de dollars courants. Source : IFPI.`);
 
         svg.append("text")
             .attr("class", "titre-graphique")
             .attr("x", compact ? 10 : marge.left)
             .attr("y", 24)
-            .text("Écoutes par heure locale");
+            .text("Revenus mondiaux de la musique enregistrée");
+
+        const legende = svg.append("g").attr("transform", `translate(${marge.left}, 46)`);
+        series.forEach((s, i) => {
+            const g = legende.append("g")
+                .attr("transform", `translate(${(i % 3) * (compact ? 110 : 150)}, ${Math.floor(i / 3) * 18})`);
+            g.append("rect").attr("width", 10).attr("height", 10).attr("rx", 2).attr("fill", s.couleur);
+            g.append("text").attr("x", 15).attr("y", 9).attr("fill", couleurCreme).attr("font-size", 11).text(s.label);
+        });
 
         svg.append("g")
             .attr("class", "axe axe-y")
             .attr("transform", `translate(${marge.left}, 0)`)
-            .call(d3.axisLeft(y).ticks(5).tickFormat(d3.format("d")).tickSize(-(width - marge.left - marge.right)))
+            .call(d3.axisLeft(y).ticks(5).tickFormat((d) => `${d} Md$`).tickSize(-(width - marge.left - marge.right)))
             .call((axis) => axis.selectAll(".tick line").attr("class", "ligne-grille").attr("opacity", 0.35))
             .call((axis) => axis.select(".domain").remove());
 
         svg.append("g")
             .attr("class", "axe")
             .attr("transform", `translate(0, ${height - marge.bottom})`)
-            .call(d3.axisBottom(x).tickFormat((hour) => {
-                if (!compact) {
-                    return `${hour}h`;
-                }
-
-                const intervalle = width < 340 ? 4 : 2;
-                return hour % intervalle === 0 ? `${hour}h` : "";
-            }).tickSizeOuter(0));
+            .call(d3.axisBottom(x)
+                .tickValues(donnees.map((d) => d.year).filter((annee, i) => i % 2 === 0 || annee === 2025))
+                .tickFormat(d3.format("d"))
+                .tickSizeOuter(0))
+            .call((axis) => axis.selectAll("text")
+                .attr("transform", "rotate(-45)")
+                .attr("text-anchor", "end"));
 
         svg.append("text")
             .attr("class", "etiquette-axe")
@@ -114,27 +100,34 @@ function drawTimeChart(listens) {
             .attr("y", (marge.top + height - marge.bottom) / 2)
             .attr("transform", `rotate(-90, 16, ${(marge.top + height - marge.bottom) / 2})`)
             .attr("text-anchor", "middle")
-            .text("Nombre d’écoutes");
+            .text("Milliards de dollars");
 
-        const barres = svg.selectAll(".barre-heure")
-            .data(ecoutesParHeure)
+        const couches = svg.selectAll(".couche")
+            .data(empilement)
+            .join("g")
+            .attr("class", "couche")
+            .attr("fill", (s, i) => series[i].couleur);
+
+        const barres = couches.selectAll("rect")
+            .data((s) => s.map((d) => ({ ...d, annee: d.data.year, cle: s.key })))
             .join("rect")
-            .attr("class", "barre-heure")
-            .attr("x", (entry) => x(entry.hour))
-            .attr("y", (entry) => entry.count === 0 ? y(0) - 2 : y(entry.count))
+            .attr("x", (d) => x(d.annee))
+            .attr("y", (d) => y(d[1]))
             .attr("width", x.bandwidth())
-            .attr("height", (entry) => entry.count === 0 ? 2 : y(0) - y(entry.count))
-            .attr("rx", 4)
-            .attr("fill", (entry) => entry.count === maximum && maximum > 0 ? couleurCorail : couleurOlive);
+            .attr("height", (d) => Math.max(0, y(d[0]) - y(d[1])));
 
-        infobulle.connecter(barres, (entry) => ({
-            titre: `${entry.hour} h`,
-            details: [
-                { label: "Écoutes", valeur: `${entry.count} sur ${listens.length}` },
-                { label: "Fuseau horaire", valeur: "Heure locale de l’appareil" }
-            ],
-            contexte: `Nombre d’écoutes enregistrées à cette heure parmi les ${listens.length} dernières écoutes du compte public « ${listenBrainzUsername} ».`
-        }));
+        infobulle.connecter(barres, (d) => {
+            const serie = series.find((s) => s.cle === d.cle);
+            const ligne = donnees.find((r) => r.year === d.annee);
+            return {
+                titre: `${d.annee} — ${serie.label}`,
+                details: [
+                    { label: "Revenu", valeur: `${formatDecimal(ligne[d.cle])} Md$` },
+                    { label: "Total", valeur: `${formatDecimal(ligne.total)} Md$` }
+                ],
+                contexte: "Revenus mondiaux de l’industrie, en dollars courants. Source : IFPI."
+            };
+        });
 
         svg.append("text")
             .attr("class", "etiquette-axe")
@@ -142,7 +135,7 @@ function drawTimeChart(listens) {
             .attr("y", height - 8)
             .attr("fill", couleurCreme)
             .attr("text-anchor", "middle")
-            .text("Heure de la journée");
+            .text("Année");
     }
 
     renderChart();
@@ -159,42 +152,63 @@ function drawTimeChart(listens) {
     }
 }
 
-function drawFormatsChart(data) {
+function drawFormatsChart(json) {
     const graphElement = document.getElementById("graphique-formats");
-
-    if (!Array.isArray(data.items) || data.items.length === 0) {
-        throw new Error("Le fichier infos.json ne contient aucun élément à compter.");
-    }
-
-    const categories = [
-        { id: "support_physique", label: "Supports physiques" },
-        { id: "appareil_lecture", label: "Appareils de lecture" },
-        { id: "distribution_numerique", label: "Distribution numérique" }
-    ];
+    const ANNEE = 2025;
     const palette = getComputedStyle(document.documentElement);
     const couleurs = [
         palette.getPropertyValue("--couleur-corail").trim(),
         palette.getPropertyValue("--couleur-creme").trim(),
         palette.getPropertyValue("--couleur-vert-olive").trim()
     ];
-    const totaux = categories.map((categorie, index) => {
-        const items = data.items.filter((item) => item.category === categorie.id);
-        return { ...categorie, count: items.length, items, couleur: couleurs[index] };
-    });
+
+const nomsFrancais = {
+    "Paid Subscriptions (Premium)": "Abonnement streaming",
+    "Paid Subscriptions (Non-Premium)": "Abonnement streaming",
+    "Free Streaming": "Streaming gratuit",
+    "Other Streaming": "Autres streaming",
+    "LP/EP": "Vinyle (LP/EP)",
+    "Synchronization": "Synchronisation",
+    "CD": "CD",
+    "Download Album": "Album téléchargé",
+    "Download Single": "Titre téléchargé",
+    "Other Digital": "Autres numériques",
+    "Vinyl Single": "Single vinyle",
+    "Other Physical": "Autres physiques",
+    "Ringtones & Ringbacks": "Sonneries",
+    "Kiosk": "Bornes musicales",
+    "Cassette": "Cassette",
+    "8 - Track": "8 pistes",
+    "DVD/VHS": "DVD / VHS",
+    "Music Video": "Clips vidéo"
+};
+
+const totaux = Array.from(
+    d3.rollup(
+        json.data.filter((d) => d.year === ANNEE),
+        (lignes) => d3.sum(lignes, (r) => r.revenue_usd) / 1e6,
+        (d) => nomsFrancais[d.format] ?? d.format
+    ),
+    ([label, count]) => ({ id: label, label, count })
+)
+    .sort((a, b) => d3.descending(a.count, b.count))
+    .slice(0, 8)
+    .map((d, i) => ({ ...d, couleur: couleurs[i % couleurs.length] }));
+
     function renderChart() {
         const width = Math.max(240, Math.floor(graphElement.clientWidth));
         const compact = width < 460;
         const marge = {
             top: 54,
             right: compact ? 12 : 24,
-            bottom: 60,
-            left: compact ? 44 : 58
+            bottom: 110,
+            left: compact ? 52 : 64
         };
-        const height = 340;
+        const height = 380;
         const x = d3.scaleBand()
             .domain(totaux.map((entry) => entry.id))
             .range([marge.left, width - marge.right])
-            .padding(0.28);
+            .padding(0.24);
         const y = d3.scaleLinear()
             .domain([0, d3.max(totaux, (entry) => entry.count) || 1])
             .nice()
@@ -213,46 +227,34 @@ function drawFormatsChart(data) {
 
         svg.append("title")
             .attr("id", "titre-svg-formats")
-            .text("Nombre d’éléments recensés par famille");
+            .text("Revenus par format aux États-Unis en 2025");
         svg.append("desc")
             .attr("id", "description-svg-formats")
-            .text(`Nombre d’éléments recensés par famille dans infos.json : ${totaux.map((entry) => `${entry.label}, ${entry.count}`).join("; ")}. Ce comptage ne mesure ni les ventes ni la popularité.`);
+            .text(`Revenus de gros des huit premiers formats aux États-Unis en ${ANNEE}, en millions de dollars. Source : RIAA.`);
         svg.append("text")
             .attr("class", "titre-graphique")
             .attr("x", marge.left)
             .attr("y", 26)
-            .text("Éléments recensés par famille");
+            .text("Revenus par format en 2025");
 
         svg.append("g")
             .attr("class", "axe axe-y")
             .attr("transform", `translate(${marge.left}, 0)`)
-            .call(d3.axisLeft(y).ticks(5).tickFormat(d3.format("d")).tickSize(-(width - marge.left - marge.right)))
+            .call(d3.axisLeft(y).ticks(5).tickFormat(formatEntier).tickSize(-(width - marge.left - marge.right)))
             .call((axis) => axis.selectAll(".tick line").attr("class", "ligne-grille").attr("opacity", 0.35))
             .call((axis) => axis.select(".domain").remove());
 
         svg.append("g")
             .attr("class", "axe")
             .attr("transform", `translate(0, ${height - marge.bottom})`)
-            .call(d3.axisBottom(x).tickFormat((id) => {
-                const categorie = categories.find((entry) => entry.id === id);
-                if (!compact) {
-                    return categorie.label;
-                }
-
-                return {
-                    support_physique: "Support",
-                    appareil_lecture: "Appareil",
-                    distribution_numerique: "Numérique"
-                }[id];
-            }).tickSizeOuter(0));
-
-        if (!compact) {
-            svg.selectAll(".axe .tick text")
+            .call(d3.axisBottom(x)
+                .tickFormat((id) => id)
+                .tickSizeOuter(0))
+            .call((axis) => axis.selectAll("text")
                 .attr("text-anchor", "end")
-                .attr("transform", "rotate(-18)")
-                .attr("dx", "-0.5em")
-                .attr("dy", "0.15em");
-        }
+                .attr("transform", "rotate(-40)")
+                .attr("dx", "-0.4em")
+                .attr("dy", "0.2em"));
 
         const barres = svg.selectAll(".barre-format")
             .data(totaux)
@@ -268,10 +270,9 @@ function drawFormatsChart(data) {
         infobulle.connecter(barres, (entry) => ({
             titre: entry.label,
             details: [
-                { label: "Éléments recensés", valeur: `${entry.count} sur ${data.items.length}` },
-                { label: "Exemples", valeur: entry.items.slice(0, 3).map((item) => item.name).join(", ") || "Aucun" }
+                { label: "Revenu", valeur: `${formatEntier(entry.count)} M$` }
             ],
-            contexte: "Comptage des repères historiques présents dans le jeu de données JSON ; ce chiffre ne représente pas des ventes."
+            contexte: `Revenus de gros aux États-Unis en ${ANNEE}. Source : RIAA.`
         }));
 
         svg.append("text")
@@ -280,7 +281,7 @@ function drawFormatsChart(data) {
             .attr("y", (marge.top + height - marge.bottom) / 2)
             .attr("transform", `rotate(-90, 16, ${(marge.top + height - marge.bottom) / 2})`)
             .attr("text-anchor", "middle")
-            .text("Nombre d’éléments");
+            .text("Millions de dollars");
     }
 
     renderChart();
@@ -297,24 +298,20 @@ function drawFormatsChart(data) {
     }
 }
 
-function drawArtistsChart(listens) {
+function drawArtistsChart(json) {
     const graphElement = document.getElementById("graphique-artistes");
-    const artists = Array.from(d3.group(listens, (listen) => listen.artist), ([name, entries]) => ({
-        name,
-        count: entries.length,
-        tracks: Array.from(new Set(entries.map((listen) => listen.track)))
-    }))
-        .sort((a, b) => d3.descending(a.count, b.count) || d3.ascending(a.name, b.name))
-        .slice(0, 8);
-
-    if (artists.length === 0) {
-        graphElement.textContent = "Aucun artiste n’a été renvoyé par ListenBrainz.";
-        return;
-    }
+    const artists = json.data
+        .map((d) => ({
+            name: String(d.year),
+            count: d.vinyl_usd / 1e6,
+            cd: d.cd_usd / 1e6
+        }))
+        .sort((a, b) => d3.ascending(a.name, b.name));
 
     const palette = getComputedStyle(document.documentElement);
     const couleurOlive = palette.getPropertyValue("--couleur-vert-olive").trim();
     const couleurCorail = palette.getPropertyValue("--couleur-corail").trim();
+
     function renderChart() {
         const width = Math.max(240, Math.floor(graphElement.clientWidth));
         const compact = width < 500;
@@ -322,9 +319,9 @@ function drawArtistsChart(listens) {
             top: 48,
             right: compact ? 12 : 28,
             bottom: 42,
-            left: compact ? Math.max(100, Math.floor(width * 0.38)) : 190
+            left: compact ? 52 : 64
         };
-        const height = Math.max(300, artists.length * 38 + marge.top + marge.bottom);
+        const height = Math.max(300, artists.length * 22 + marge.top + marge.bottom);
         const x = d3.scaleLinear()
             .domain([0, d3.max(artists, (entry) => entry.count) || 1])
             .nice()
@@ -347,34 +344,25 @@ function drawArtistsChart(listens) {
 
         svg.append("title")
             .attr("id", "titre-svg-artistes")
-            .text("Artistes les plus écoutés parmi les écoutes récentes");
+            .text("Revenus du vinyle aux États-Unis, 2007–2025");
         svg.append("desc")
             .attr("id", "description-svg-artistes")
-            .text(`Classement des ${artists.length} artistes les plus présents parmi les ${listens.length} dernières écoutes de ${listenBrainzUsername} sur ListenBrainz. Les barres indiquent le nombre d’apparitions, par ordre décroissant.`);
+            .text("Revenus de gros du vinyle (LP/EP) par année, en millions de dollars constants 2025. Le CD est indiqué dans l’infobulle. Source : RIAA.");
         svg.append("text")
             .attr("class", "titre-graphique")
             .attr("x", compact ? 10 : marge.left)
             .attr("y", 24)
-            .text(compact ? "Artistes les plus écoutés" : "Apparitions parmi les dernières écoutes");
+            .text("Revenus du vinyle par année");
 
         svg.append("g")
             .attr("class", "axe")
             .attr("transform", `translate(0, ${height - marge.bottom})`)
-            .call(d3.axisBottom(x).ticks(5).tickFormat(d3.format("d")).tickSizeOuter(0));
+            .call(d3.axisBottom(x).ticks(5).tickFormat(formatEntier).tickSizeOuter(0));
 
         svg.append("g")
             .attr("class", "axe axe-y")
             .attr("transform", `translate(${marge.left}, 0)`)
-            .call(d3.axisLeft(y)
-                .tickFormat((name) => {
-                    if (!compact) {
-                        return name;
-                    }
-
-                    const longueurMax = Math.max(11, Math.floor((marge.left - 10) / 6));
-                    return name.length > longueurMax ? `${name.slice(0, longueurMax - 1)}…` : name;
-                })
-                .tickSize(0))
+            .call(d3.axisLeft(y).tickSize(0))
             .call((axis) => axis.select(".domain").remove());
 
         const barres = svg.selectAll(".barre-artiste")
@@ -386,15 +374,15 @@ function drawArtistsChart(listens) {
             .attr("width", (entry) => Math.max(2, x(entry.count) - marge.left))
             .attr("height", y.bandwidth())
             .attr("rx", 4)
-            .attr("fill", (entry, index) => index === 0 ? couleurCorail : couleurOlive);
+            .attr("fill", (entry, index) => index === artists.length - 1 ? couleurCorail : couleurOlive);
 
         infobulle.connecter(barres, (entry) => ({
-            titre: entry.name,
+            titre: `Année ${entry.name}`,
             details: [
-                { label: "Apparitions", valeur: `${entry.count} sur ${listens.length} écoutes` },
-                { label: "Titres associés", valeur: entry.tracks.slice(0, 3).join(", ") || "Non renseignés" }
+                { label: "Vinyle", valeur: `${formatEntier(entry.count)} M$` },
+                { label: "CD", valeur: `${formatEntier(entry.cd)} M$` }
             ],
-            contexte: `Classement calculé à partir des 50 dernières écoutes fournies par l’API publique ListenBrainz du compte « ${listenBrainzUsername} ».`
+            contexte: "Revenus de gros en dollars constants 2025. Source : RIAA."
         }));
     }
 
@@ -412,47 +400,25 @@ function drawArtistsChart(listens) {
     }
 }
 
-async function initializeListenBrainzChart() {
-    const graphElement = document.getElementById("graphique-ecoutes");
-    const artistsGraphElement = document.getElementById("graphique-artistes");
-
-    if (!graphElement || !artistsGraphElement) {
+async function initialiserGraphiques() {
+    if (!window.d3) {
+        console.error("D3.js n’est pas chargé.");
         return;
     }
 
     try {
-        if (!window.d3) {
-            throw new Error("La bibliothèque D3.js n’a pas été chargée.");
-        }
+        const [monde, succession, vinyle] = await Promise.all([
+            d3.json("ifpi-revenus-mondiaux.json"),
+            d3.json("riaa-succession-formats.json"),
+            d3.json("riaa-vinyle-cd.json"),
+        ]);
 
-        const listens = await fetchTimeData();
-        drawTimeChart(listens);
-        drawArtistsChart(listens);
+        drawTimeChart(monde);
+        drawFormatsChart(succession);
+        drawArtistsChart(vinyle);
     } catch (error) {
-        console.error("Impossible de charger les écoutes ListenBrainz :", error);
-        graphElement.setAttribute("role", "alert");
-        graphElement.textContent = "Impossible de charger les écoutes ListenBrainz. Vérifie ta connexion et réessaie.";
-        artistsGraphElement.setAttribute("role", "alert");
-        artistsGraphElement.textContent = "Impossible de charger les artistes ListenBrainz. Vérifie ta connexion et réessaie.";
+        console.error("Chargement des JSON impossible :", error);
     }
 }
 
-async function initializeFormatsChart() {
-    const graphElement = document.getElementById("graphique-formats");
-
-    try {
-        if (!window.d3) {
-            throw new Error("La bibliothèque D3.js n’a pas été chargée.");
-        }
-
-        const data = await d3.json("infos.json");
-        drawFormatsChart(data);
-    } catch (error) {
-        console.error("Impossible de créer le graphique des formats :", error);
-        graphElement.setAttribute("role", "alert");
-        graphElement.textContent = "Le graphique des formats n’a pas pu être chargé. Vérifie le fichier infos.json.";
-    }
-}
-
-initializeListenBrainzChart();
-initializeFormatsChart();
+initialiserGraphiques();

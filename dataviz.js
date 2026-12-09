@@ -107,7 +107,7 @@
             const debut = data.metadata.period.start;
             const fin = data.metadata.period.end;
             const echelleX = d3.scaleLinear()
-                .domain([debut, fin])
+                .domain([debut - 7, fin + 4])
                 .range([marge.gauche, largeur - marge.droite]);
             const echelleY = d3.scaleBand()
                 .domain(items.map((item) => item.id))
@@ -131,9 +131,9 @@
 
             svg.append("text")
                 .attr("class", "titre-graphique")
-                .attr("x", compact ? 12 : marge.gauche)
+                .attr("x", 24)
                 .attr("y", 20)
-                .text(compact ? "Évolution des supports" : "Apparition et périodes de popularité estimées");
+                .text(compact ? "Chronologie des supports" : "La chronologie des supports musicaux (1877–2026)");
 
             const legende = svg.append("g").attr("aria-hidden", "true");
             const positionsLegende = compact
@@ -143,9 +143,9 @@
                     { categorie: categories[2], x: 12, y: 68, label: "Numérique" }
                 ]
                 : [
-                    { categorie: categories[0], x: marge.gauche, y: 44 },
-                    { categorie: categories[1], x: marge.gauche + 145, y: 44 },
-                    { categorie: categories[2], x: marge.gauche, y: 68 }
+                    { categorie: categories[0], x: 24, y: 44 },
+                    { categorie: categories[1], x: 24 + 145, y: 44 },
+                    { categorie: categories[2], x: 24, y: 68 }
                 ];
 
             positionsLegende.forEach(({ categorie, x, y, label }) => {
@@ -167,7 +167,7 @@
             const legendeApparition = legende.append("g")
                 .attr("transform", compact
                     ? "translate(112, 68)"
-                    : `translate(${marge.gauche + 180}, 68)`);
+                    : `translate(${24 + 180}, 68)`);
             legendeApparition.append("circle")
                 .attr("cx", 5)
                 .attr("cy", 5)
@@ -182,7 +182,7 @@
             const legendeRegain = legende.append("g")
                 .attr("transform", compact
                     ? "translate(12, 92)"
-                    : `translate(${marge.gauche + 285}, 68)`);
+                    : `translate(${24 + 285}, 68)`);
             legendeRegain.append("line")
                 .attr("x1", 0)
                 .attr("x2", 16)
@@ -232,15 +232,19 @@
                 });
 
             lignes.append("rect")
+                .attr("class", "barre-popularite")
                 .attr("x", (item) => echelleX(item.popular_from))
                 .attr("y", echelleY.bandwidth() * 0.2)
                 .attr("width", (item) => Math.max(2, echelleX(item.finPopularite) - echelleX(item.popular_from)))
                 .attr("height", echelleY.bandwidth() * 0.6)
                 .attr("rx", echelleY.bandwidth() * 0.3)
                 .attr("fill", (item) => couleurs[item.category] || couleurs.texte)
-                .attr("opacity", 0.82);
+                .attr("stroke", couleurs.texte)
+                .attr("stroke-width", 1)
+                .attr("stroke-opacity", 0.25)
+                .attr("opacity", 0.92);
 
-            infobulle.connecter(lignes.selectAll("rect:not([stroke])"), (item) => ({
+            infobulle.connecter(lignes.selectAll(".barre-popularite"), (item) => ({
                 titre: item.name,
                 details: [
                     { label: "Famille", valeur: item.nomCategorie },
@@ -252,18 +256,31 @@
                 contexte: item.description
             }));
 
-            lignes.filter((item) => item.debutRegain !== null)
-                .append("rect")
+            const lignesRegain = lignes.filter((item) => item.debutRegain !== null);
+
+            lignesRegain.append("line")
+                .attr("class", "lien-regain")
+                .attr("x1", (item) => echelleX(item.finPopularite))
+                .attr("x2", (item) => echelleX(item.debutRegain))
+                .attr("y1", echelleY.bandwidth() / 2)
+                .attr("y2", echelleY.bandwidth() / 2)
+                .attr("stroke", couleurs.apparition)
+                .attr("stroke-width", 1.5)
+                .attr("stroke-dasharray", "3 4")
+                .attr("opacity", 0.7);
+
+            lignesRegain.append("rect")
+                .attr("class", "barre-regain")
                 .attr("x", (item) => echelleX(item.debutRegain))
-                .attr("y", echelleY.bandwidth() * 0.12)
+                .attr("y", echelleY.bandwidth() * 0.22)
                 .attr("width", (item) => Math.max(3, echelleX(item.finRegain) - echelleX(item.debutRegain)))
-                .attr("height", echelleY.bandwidth() * 0.76)
-                .attr("rx", echelleY.bandwidth() * 0.38)
+                .attr("height", echelleY.bandwidth() * 0.56)
+                .attr("rx", echelleY.bandwidth() * 0.28)
                 .attr("fill", "none")
                 .attr("stroke", couleurs.apparition)
                 .attr("stroke-width", 2);
 
-            infobulle.connecter(lignes.selectAll("rect[stroke]"), (item) => ({
+            infobulle.connecter(lignes.selectAll(".barre-regain"), (item) => ({
                 titre: `${item.name} — regain d’intérêt`,
                 details: [
                     { label: "Période de regain estimée", valeur: `${item.debutRegain}–${item.finRegain}` },
@@ -277,9 +294,9 @@
                 .attr("cx", (item) => echelleX(item.introduced))
                 .attr("cy", echelleY.bandwidth() / 2)
                 .attr("r", 5)
-                .attr("fill", couleurs.apparition)
-                .attr("stroke", couleurs.texte)
-                .attr("stroke-width", 1.5);
+                .attr("fill", couleurs.texte)
+                .attr("stroke", couleurs.apparition)
+                .attr("stroke-width", 2);
 
             infobulle.connecter(lignes.selectAll("circle"), (item) => ({
                 titre: item.name,

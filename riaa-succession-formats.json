@@ -1,0 +1,3684 @@
+{
+  "metadata": {
+    "title": "La succession des formats dominants aux États-Unis",
+    "subtitle": "Classement des formats par revenu, 1973–2025",
+    "source": "RIAA, US Revenue Database",
+    "scope": "États-Unis",
+    "unit": "dollars (revenus de gros)",
+    "period": {
+      "start": 1973,
+      "end": 2025
+    },
+    "note": "Rang calculé sur les revenus de gros par format. Un format absent du classement (rank null) n'a pas de revenu cette année-là. Pour un bump chart, filtrer les formats souhaités puis garder rank non nul."
+  },
+  "data": [
+    {
+      "year": 1973,
+      "rank": 1,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 755713350
+    },
+    {
+      "year": 1973,
+      "rank": 2,
+      "format": "8 - Track",
+      "category": "Physical",
+      "revenue_usd": 267483000
+    },
+    {
+      "year": 1973,
+      "rank": 3,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 100711603
+    },
+    {
+      "year": 1973,
+      "rank": 4,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 41572000
+    },
+    {
+      "year": 1973,
+      "rank": 5,
+      "format": "Other Tapes",
+      "category": "Physical",
+      "revenue_usd": 8533200
+    },
+    {
+      "year": 1974,
+      "rank": 1,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 822429617
+    },
+    {
+      "year": 1974,
+      "rank": 2,
+      "format": "8 - Track",
+      "category": "Physical",
+      "revenue_usd": 300412400
+    },
+    {
+      "year": 1974,
+      "rank": 3,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 102831848
+    },
+    {
+      "year": 1974,
+      "rank": 4,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 47698400
+    },
+    {
+      "year": 1974,
+      "rank": 5,
+      "format": "Other Tapes",
+      "category": "Physical",
+      "revenue_usd": 7275100
+    },
+    {
+      "year": 1975,
+      "rank": 1,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 900669602
+    },
+    {
+      "year": 1975,
+      "rank": 2,
+      "format": "8 - Track",
+      "category": "Physical",
+      "revenue_usd": 318901000
+    },
+    {
+      "year": 1975,
+      "rank": 3,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 112107916
+    },
+    {
+      "year": 1975,
+      "rank": 4,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 54043600
+    },
+    {
+      "year": 1975,
+      "rank": 5,
+      "format": "Other Tapes",
+      "category": "Physical",
+      "revenue_usd": 5579400
+    },
+    {
+      "year": 1976,
+      "rank": 1,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 1008628652
+    },
+    {
+      "year": 1976,
+      "rank": 2,
+      "format": "8 - Track",
+      "category": "Physical",
+      "revenue_usd": 370975400
+    },
+    {
+      "year": 1976,
+      "rank": 3,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 129917968
+    },
+    {
+      "year": 1976,
+      "rank": 4,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 79697900
+    },
+    {
+      "year": 1976,
+      "rank": 5,
+      "format": "Other Tapes",
+      "category": "Physical",
+      "revenue_usd": 2789700
+    },
+    {
+      "year": 1977,
+      "rank": 1,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 1331353430
+    },
+    {
+      "year": 1977,
+      "rank": 2,
+      "format": "8 - Track",
+      "category": "Physical",
+      "revenue_usd": 443617000
+    },
+    {
+      "year": 1977,
+      "rank": 3,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 136531200
+    },
+    {
+      "year": 1977,
+      "rank": 4,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 129917968
+    },
+    {
+      "year": 1978,
+      "rank": 1,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 1500084934
+    },
+    {
+      "year": 1978,
+      "rank": 2,
+      "format": "8 - Track",
+      "category": "Physical",
+      "revenue_usd": 518556000
+    },
+    {
+      "year": 1978,
+      "rank": 3,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 246040600
+    },
+    {
+      "year": 1978,
+      "rank": 4,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 137974897
+    },
+    {
+      "year": 1979,
+      "rank": 1,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 1247594190
+    },
+    {
+      "year": 1979,
+      "rank": 2,
+      "format": "8 - Track",
+      "category": "Physical",
+      "revenue_usd": 374312100
+    },
+    {
+      "year": 1979,
+      "rank": 3,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 317588200
+    },
+    {
+      "year": 1979,
+      "rank": 4,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 187429594
+    },
+    {
+      "year": 1980,
+      "rank": 1,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 1334325337
+    },
+    {
+      "year": 1980,
+      "rank": 2,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 385635000
+    },
+    {
+      "year": 1980,
+      "rank": 3,
+      "format": "8 - Track",
+      "category": "Physical",
+      "revenue_usd": 288269000
+    },
+    {
+      "year": 1980,
+      "rank": 4,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 132515268
+    },
+    {
+      "year": 1981,
+      "rank": 1,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 1420268019
+    },
+    {
+      "year": 1981,
+      "rank": 2,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 581351600
+    },
+    {
+      "year": 1981,
+      "rank": 3,
+      "format": "8 - Track",
+      "category": "Physical",
+      "revenue_usd": 171211000
+    },
+    {
+      "year": 1981,
+      "rank": 4,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 135907658
+    },
+    {
+      "year": 1982,
+      "rank": 1,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 1167595321
+    },
+    {
+      "year": 1982,
+      "rank": 2,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 757321500
+    },
+    {
+      "year": 1982,
+      "rank": 3,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 150007283
+    },
+    {
+      "year": 1982,
+      "rank": 4,
+      "format": "8 - Track",
+      "category": "Physical",
+      "revenue_usd": 19692000
+    },
+    {
+      "year": 1983,
+      "rank": 1,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 1024397952
+    },
+    {
+      "year": 1983,
+      "rank": 2,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 990562300
+    },
+    {
+      "year": 1983,
+      "rank": 3,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 142745446
+    },
+    {
+      "year": 1983,
+      "rank": 4,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 9821727
+    },
+    {
+      "year": 1984,
+      "rank": 1,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 1303993300
+    },
+    {
+      "year": 1984,
+      "rank": 2,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 939365037
+    },
+    {
+      "year": 1984,
+      "rank": 3,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 158329242
+    },
+    {
+      "year": 1984,
+      "rank": 4,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 58987464
+    },
+    {
+      "year": 1985,
+      "rank": 1,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 1319090500
+    },
+    {
+      "year": 1985,
+      "rank": 2,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 776637997
+    },
+    {
+      "year": 1985,
+      "rank": 3,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 222416429
+    },
+    {
+      "year": 1985,
+      "rank": 4,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 148947161
+    },
+    {
+      "year": 1986,
+      "rank": 1,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 1367226500
+    },
+    {
+      "year": 1986,
+      "rank": 2,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 596200821
+    },
+    {
+      "year": 1986,
+      "rank": 3,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 531115585
+    },
+    {
+      "year": 1986,
+      "rank": 4,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 120906930
+    },
+    {
+      "year": 1987,
+      "rank": 1,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 1618955900
+    },
+    {
+      "year": 1987,
+      "rank": 2,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 909994405
+    },
+    {
+      "year": 1987,
+      "rank": 3,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 481024284
+    },
+    {
+      "year": 1987,
+      "rank": 4,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 107761416
+    },
+    {
+      "year": 1987,
+      "rank": 5,
+      "format": "Cassette Single",
+      "category": "Physical",
+      "revenue_usd": 7822100
+    },
+    {
+      "year": 1988,
+      "rank": 1,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 1851649700
+    },
+    {
+      "year": 1988,
+      "rank": 2,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 1193396904
+    },
+    {
+      "year": 1988,
+      "rank": 3,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 322785429
+    },
+    {
+      "year": 1988,
+      "rank": 4,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 95623017
+    },
+    {
+      "year": 1988,
+      "rank": 5,
+      "format": "Cassette Single",
+      "category": "Physical",
+      "revenue_usd": 31343100
+    },
+    {
+      "year": 1988,
+      "rank": 6,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 4560975
+    },
+    {
+      "year": 1989,
+      "rank": 1,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 1830152600
+    },
+    {
+      "year": 1989,
+      "rank": 2,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 1477655950
+    },
+    {
+      "year": 1989,
+      "rank": 3,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 133614487
+    },
+    {
+      "year": 1989,
+      "rank": 4,
+      "format": "Cassette Single",
+      "category": "Physical",
+      "revenue_usd": 106446200
+    },
+    {
+      "year": 1989,
+      "rank": 5,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 68017428
+    },
+    {
+      "year": 1989,
+      "rank": 6,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 61699109
+    },
+    {
+      "year": 1990,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 1970969307
+    },
+    {
+      "year": 1990,
+      "rank": 2,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 1899402800
+    },
+    {
+      "year": 1990,
+      "rank": 3,
+      "format": "Cassette Single",
+      "category": "Physical",
+      "revenue_usd": 141071300
+    },
+    {
+      "year": 1990,
+      "rank": 4,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 101554617
+    },
+    {
+      "year": 1990,
+      "rank": 5,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 52463246
+    },
+    {
+      "year": 1990,
+      "rank": 6,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 50037765
+    },
+    {
+      "year": 1990,
+      "rank": 7,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 2792433
+    },
+    {
+      "year": 1991,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 2476959545
+    },
+    {
+      "year": 1991,
+      "rank": 2,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 1651721200
+    },
+    {
+      "year": 1991,
+      "rank": 3,
+      "format": "Cassette Single",
+      "category": "Physical",
+      "revenue_usd": 126028800
+    },
+    {
+      "year": 1991,
+      "rank": 4,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 69608824
+    },
+    {
+      "year": 1991,
+      "rank": 5,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 33870902
+    },
+    {
+      "year": 1991,
+      "rank": 6,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 17831439
+    },
+    {
+      "year": 1991,
+      "rank": 7,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 16335736
+    },
+    {
+      "year": 1992,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 3041594627
+    },
+    {
+      "year": 1992,
+      "rank": 2,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 1704616100
+    },
+    {
+      "year": 1992,
+      "rank": 3,
+      "format": "Cassette Single",
+      "category": "Physical",
+      "revenue_usd": 163443600
+    },
+    {
+      "year": 1992,
+      "rank": 4,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 92772471
+    },
+    {
+      "year": 1992,
+      "rank": 5,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 35196055
+    },
+    {
+      "year": 1992,
+      "rank": 6,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 20989792
+    },
+    {
+      "year": 1992,
+      "rank": 7,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 8187905
+    },
+    {
+      "year": 1993,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 3718208816
+    },
+    {
+      "year": 1993,
+      "rank": 2,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 1594942600
+    },
+    {
+      "year": 1993,
+      "rank": 3,
+      "format": "Cassette Single",
+      "category": "Physical",
+      "revenue_usd": 163279500
+    },
+    {
+      "year": 1993,
+      "rank": 4,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 125720255
+    },
+    {
+      "year": 1993,
+      "rank": 5,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 27139127
+    },
+    {
+      "year": 1993,
+      "rank": 6,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 21315576
+    },
+    {
+      "year": 1993,
+      "rank": 7,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 6429022
+    },
+    {
+      "year": 1994,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 4833488731
+    },
+    {
+      "year": 1994,
+      "rank": 2,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 1628090800
+    },
+    {
+      "year": 1994,
+      "rank": 3,
+      "format": "Cassette Single",
+      "category": "Physical",
+      "revenue_usd": 150370300
+    },
+    {
+      "year": 1994,
+      "rank": 4,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 136211678
+    },
+    {
+      "year": 1994,
+      "rank": 5,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 26109253
+    },
+    {
+      "year": 1994,
+      "rank": 6,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 25018883
+    },
+    {
+      "year": 1994,
+      "rank": 7,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 10795905
+    },
+    {
+      "year": 1995,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 5354782589
+    },
+    {
+      "year": 1995,
+      "rank": 2,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 1260069200
+    },
+    {
+      "year": 1995,
+      "rank": 3,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 129846095
+    },
+    {
+      "year": 1995,
+      "rank": 4,
+      "format": "Cassette Single",
+      "category": "Physical",
+      "revenue_usd": 129256100
+    },
+    {
+      "year": 1995,
+      "rank": 5,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 51613479
+    },
+    {
+      "year": 1995,
+      "rank": 6,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 24753852
+    },
+    {
+      "year": 1995,
+      "rank": 7,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 15223439
+    },
+    {
+      "year": 1996,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 5673017956
+    },
+    {
+      "year": 1996,
+      "rank": 2,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 1042199100
+    },
+    {
+      "year": 1996,
+      "rank": 3,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 139158707
+    },
+    {
+      "year": 1996,
+      "rank": 4,
+      "format": "Cassette Single",
+      "category": "Physical",
+      "revenue_usd": 103547100
+    },
+    {
+      "year": 1996,
+      "rank": 5,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 85681168
+    },
+    {
+      "year": 1996,
+      "rank": 6,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 25177901
+    },
+    {
+      "year": 1996,
+      "rank": 7,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 22319624
+    },
+    {
+      "year": 1997,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 5661825756
+    },
+    {
+      "year": 1997,
+      "rank": 2,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 832916900
+    },
+    {
+      "year": 1997,
+      "rank": 3,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 190908535
+    },
+    {
+      "year": 1997,
+      "rank": 4,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 126916102
+    },
+    {
+      "year": 1997,
+      "rank": 5,
+      "format": "Cassette Single",
+      "category": "Physical",
+      "revenue_usd": 73024500
+    },
+    {
+      "year": 1997,
+      "rank": 6,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 20196834
+    },
+    {
+      "year": 1997,
+      "rank": 7,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 18870174
+    },
+    {
+      "year": 1998,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 6518885622
+    },
+    {
+      "year": 1998,
+      "rank": 2,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 776685300
+    },
+    {
+      "year": 1998,
+      "rank": 3,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 299418140
+    },
+    {
+      "year": 1998,
+      "rank": 4,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 99224470
+    },
+    {
+      "year": 1998,
+      "rank": 5,
+      "format": "Cassette Single",
+      "category": "Physical",
+      "revenue_usd": 51636800
+    },
+    {
+      "year": 1998,
+      "rank": 6,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 20621392
+    },
+    {
+      "year": 1998,
+      "rank": 7,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 13622570
+    },
+    {
+      "year": 1999,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 7318499807
+    },
+    {
+      "year": 1999,
+      "rank": 2,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 580695200
+    },
+    {
+      "year": 1999,
+      "rank": 3,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 222029160
+    },
+    {
+      "year": 1999,
+      "rank": 4,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 103506201
+    },
+    {
+      "year": 1999,
+      "rank": 5,
+      "format": "Cassette Single",
+      "category": "Physical",
+      "revenue_usd": 26256000
+    },
+    {
+      "year": 1999,
+      "rank": 6,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 19287066
+    },
+    {
+      "year": 1999,
+      "rank": 7,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 14788704
+    },
+    {
+      "year": 2000,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 7545884202
+    },
+    {
+      "year": 2000,
+      "rank": 2,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 342422000
+    },
+    {
+      "year": 2000,
+      "rank": 3,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 166153492
+    },
+    {
+      "year": 2000,
+      "rank": 4,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 66413376
+    },
+    {
+      "year": 2000,
+      "rank": 5,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 16800369
+    },
+    {
+      "year": 2000,
+      "rank": 6,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 13940606
+    },
+    {
+      "year": 2000,
+      "rank": 7,
+      "format": "Cassette Single",
+      "category": "Physical",
+      "revenue_usd": 2516200
+    },
+    {
+      "year": 2001,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 7371662758
+    },
+    {
+      "year": 2001,
+      "rank": 2,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 198779800
+    },
+    {
+      "year": 2001,
+      "rank": 3,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 194032385
+    },
+    {
+      "year": 2001,
+      "rank": 4,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 36953203
+    },
+    {
+      "year": 2001,
+      "rank": 5,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 16643918
+    },
+    {
+      "year": 2001,
+      "rank": 6,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 16618416
+    },
+    {
+      "year": 2001,
+      "rank": 7,
+      "format": "DVD Audio",
+      "category": "Physical",
+      "revenue_usd": 3280272
+    },
+    {
+      "year": 2002,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 6877549958
+    },
+    {
+      "year": 2002,
+      "rank": 2,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 169984629
+    },
+    {
+      "year": 2002,
+      "rank": 3,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 114760600
+    },
+    {
+      "year": 2002,
+      "rank": 4,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 13198521
+    },
+    {
+      "year": 2002,
+      "rank": 5,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 12433486
+    },
+    {
+      "year": 2002,
+      "rank": 6,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 9121949
+    },
+    {
+      "year": 2002,
+      "rank": 7,
+      "format": "DVD Audio",
+      "category": "Physical",
+      "revenue_usd": 4647052
+    },
+    {
+      "year": 2003,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 6414329915
+    },
+    {
+      "year": 2003,
+      "rank": 2,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 235703375
+    },
+    {
+      "year": 2003,
+      "rank": 3,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 59130700
+    },
+    {
+      "year": 2003,
+      "rank": 4,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 16754601
+    },
+    {
+      "year": 2003,
+      "rank": 5,
+      "format": "SACD",
+      "category": "Physical",
+      "revenue_usd": 14667544
+    },
+    {
+      "year": 2003,
+      "rank": 6,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 13161300
+    },
+    {
+      "year": 2003,
+      "rank": 7,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 11396313
+    },
+    {
+      "year": 2003,
+      "rank": 8,
+      "format": "DVD Audio",
+      "category": "Physical",
+      "revenue_usd": 4373696
+    },
+    {
+      "year": 2004,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 6536302056
+    },
+    {
+      "year": 2004,
+      "rank": 2,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 357887194
+    },
+    {
+      "year": 2004,
+      "rank": 3,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 101232896
+    },
+    {
+      "year": 2004,
+      "rank": 4,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 32104127
+    },
+    {
+      "year": 2004,
+      "rank": 5,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 12963900
+    },
+    {
+      "year": 2004,
+      "rank": 6,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 11705672
+    },
+    {
+      "year": 2004,
+      "rank": 7,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 10548215
+    },
+    {
+      "year": 2004,
+      "rank": 8,
+      "format": "SACD",
+      "category": "Physical",
+      "revenue_usd": 9257842
+    },
+    {
+      "year": 2004,
+      "rank": 9,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 6981084
+    },
+    {
+      "year": 2004,
+      "rank": 10,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 6900000
+    },
+    {
+      "year": 2004,
+      "rank": 11,
+      "format": "DVD Audio",
+      "category": "Physical",
+      "revenue_usd": 3553628
+    },
+    {
+      "year": 2005,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 6007356388
+    },
+    {
+      "year": 2005,
+      "rank": 2,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 354940165
+    },
+    {
+      "year": 2005,
+      "rank": 3,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 266506602
+    },
+    {
+      "year": 2005,
+      "rank": 4,
+      "format": "Ringtones & Ringbacks",
+      "category": "Digital Downloads",
+      "revenue_usd": 213202671
+    },
+    {
+      "year": 2005,
+      "rank": 5,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 95747913
+    },
+    {
+      "year": 2005,
+      "rank": 6,
+      "format": "Paid Subscriptions (Premium)",
+      "category": "Streaming",
+      "revenue_usd": 74599999
+    },
+    {
+      "year": 2005,
+      "rank": 7,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 20400000
+    },
+    {
+      "year": 2005,
+      "rank": 8,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 8612464
+    },
+    {
+      "year": 2005,
+      "rank": 9,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 7165700
+    },
+    {
+      "year": 2005,
+      "rank": 10,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 6996806
+    },
+    {
+      "year": 2005,
+      "rank": 11,
+      "format": "DVD Audio",
+      "category": "Physical",
+      "revenue_usd": 6123174
+    },
+    {
+      "year": 2005,
+      "rank": 12,
+      "format": "SACD",
+      "category": "Physical",
+      "revenue_usd": 5577013
+    },
+    {
+      "year": 2005,
+      "rank": 13,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 5072921
+    },
+    {
+      "year": 2005,
+      "rank": 14,
+      "format": "Download Music Video",
+      "category": "Digital Downloads",
+      "revenue_usd": 2720163
+    },
+    {
+      "year": 2005,
+      "rank": 15,
+      "format": "Kiosk",
+      "category": "Digital Downloads",
+      "revenue_usd": 638309
+    },
+    {
+      "year": 2006,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 5352041642
+    },
+    {
+      "year": 2006,
+      "rank": 2,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 425911734
+    },
+    {
+      "year": 2006,
+      "rank": 3,
+      "format": "Ringtones & Ringbacks",
+      "category": "Digital Downloads",
+      "revenue_usd": 391309836
+    },
+    {
+      "year": 2006,
+      "rank": 4,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 265880951
+    },
+    {
+      "year": 2006,
+      "rank": 5,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 194670960
+    },
+    {
+      "year": 2006,
+      "rank": 6,
+      "format": "Paid Subscriptions (Premium)",
+      "category": "Streaming",
+      "revenue_usd": 103099999
+    },
+    {
+      "year": 2006,
+      "rank": 7,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 32800000
+    },
+    {
+      "year": 2006,
+      "rank": 8,
+      "format": "Download Music Video",
+      "category": "Digital Downloads",
+      "revenue_usd": 14483032
+    },
+    {
+      "year": 2006,
+      "rank": 9,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 9522231
+    },
+    {
+      "year": 2006,
+      "rank": 10,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 5247605
+    },
+    {
+      "year": 2006,
+      "rank": 11,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 3583623
+    },
+    {
+      "year": 2006,
+      "rank": 12,
+      "format": "SACD",
+      "category": "Physical",
+      "revenue_usd": 3067357
+    },
+    {
+      "year": 2006,
+      "rank": 13,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 2023900
+    },
+    {
+      "year": 2006,
+      "rank": 14,
+      "format": "DVD Audio",
+      "category": "Physical",
+      "revenue_usd": 1312109
+    },
+    {
+      "year": 2006,
+      "rank": 15,
+      "format": "Kiosk",
+      "category": "Digital Downloads",
+      "revenue_usd": 1212788
+    },
+    {
+      "year": 2007,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 4255491531
+    },
+    {
+      "year": 2007,
+      "rank": 2,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 594926655
+    },
+    {
+      "year": 2007,
+      "rank": 3,
+      "format": "Ringtones & Ringbacks",
+      "category": "Digital Downloads",
+      "revenue_usd": 533916935
+    },
+    {
+      "year": 2007,
+      "rank": 4,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 350958084
+    },
+    {
+      "year": 2007,
+      "rank": 5,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 285802867
+    },
+    {
+      "year": 2007,
+      "rank": 6,
+      "format": "Paid Subscriptions (Premium)",
+      "category": "Streaming",
+      "revenue_usd": 116999999
+    },
+    {
+      "year": 2007,
+      "rank": 7,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 36200000
+    },
+    {
+      "year": 2007,
+      "rank": 8,
+      "format": "Download Music Video",
+      "category": "Digital Downloads",
+      "revenue_usd": 20732056
+    },
+    {
+      "year": 2007,
+      "rank": 9,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 13889114
+    },
+    {
+      "year": 2007,
+      "rank": 10,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 5677948
+    },
+    {
+      "year": 2007,
+      "rank": 11,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 2120244
+    },
+    {
+      "year": 2007,
+      "rank": 12,
+      "format": "SACD",
+      "category": "Physical",
+      "revenue_usd": 2007725
+    },
+    {
+      "year": 2007,
+      "rank": 13,
+      "format": "Kiosk",
+      "category": "Digital Downloads",
+      "revenue_usd": 1659604
+    },
+    {
+      "year": 2007,
+      "rank": 14,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 1641000
+    },
+    {
+      "year": 2007,
+      "rank": 15,
+      "format": "DVD Audio",
+      "category": "Physical",
+      "revenue_usd": 1530794
+    },
+    {
+      "year": 2008,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 3124279862
+    },
+    {
+      "year": 2008,
+      "rank": 2,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 757192717
+    },
+    {
+      "year": 2008,
+      "rank": 3,
+      "format": "Ringtones & Ringbacks",
+      "category": "Digital Downloads",
+      "revenue_usd": 494118429
+    },
+    {
+      "year": 2008,
+      "rank": 4,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 448258285
+    },
+    {
+      "year": 2008,
+      "rank": 5,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 133971936
+    },
+    {
+      "year": 2008,
+      "rank": 6,
+      "format": "Paid Subscriptions (Premium)",
+      "category": "Streaming",
+      "revenue_usd": 110699999
+    },
+    {
+      "year": 2008,
+      "rank": 7,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 100000000
+    },
+    {
+      "year": 2008,
+      "rank": 8,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 34389203
+    },
+    {
+      "year": 2008,
+      "rank": 9,
+      "format": "Download Music Video",
+      "category": "Digital Downloads",
+      "revenue_usd": 30362905
+    },
+    {
+      "year": 2008,
+      "rank": 10,
+      "format": "SACD",
+      "category": "Physical",
+      "revenue_usd": 1728874
+    },
+    {
+      "year": 2008,
+      "rank": 11,
+      "format": "Kiosk",
+      "category": "Digital Downloads",
+      "revenue_usd": 1659604
+    },
+    {
+      "year": 2008,
+      "rank": 12,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 1628920
+    },
+    {
+      "year": 2008,
+      "rank": 13,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 1537177
+    },
+    {
+      "year": 2008,
+      "rank": 14,
+      "format": "DVD Audio",
+      "category": "Physical",
+      "revenue_usd": 656054
+    },
+    {
+      "year": 2008,
+      "rank": 15,
+      "format": "Cassette",
+      "category": "Physical",
+      "revenue_usd": 492300
+    },
+    {
+      "year": 2009,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 2466167066
+    },
+    {
+      "year": 2009,
+      "rank": 2,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 859746042
+    },
+    {
+      "year": 2009,
+      "rank": 3,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 525167073
+    },
+    {
+      "year": 2009,
+      "rank": 4,
+      "format": "Ringtones & Ringbacks",
+      "category": "Digital Downloads",
+      "revenue_usd": 355405211
+    },
+    {
+      "year": 2009,
+      "rank": 5,
+      "format": "Synchronization",
+      "category": "Synchronization",
+      "revenue_usd": 201200000
+    },
+    {
+      "year": 2009,
+      "rank": 6,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 155500000
+    },
+    {
+      "year": 2009,
+      "rank": 7,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 123539453
+    },
+    {
+      "year": 2009,
+      "rank": 8,
+      "format": "Paid Subscriptions (Premium)",
+      "category": "Streaming",
+      "revenue_usd": 103099999
+    },
+    {
+      "year": 2009,
+      "rank": 9,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 38695435
+    },
+    {
+      "year": 2009,
+      "rank": 10,
+      "format": "Download Music Video",
+      "category": "Digital Downloads",
+      "revenue_usd": 30068834
+    },
+    {
+      "year": 2009,
+      "rank": 11,
+      "format": "Kiosk",
+      "category": "Digital Downloads",
+      "revenue_usd": 4021349
+    },
+    {
+      "year": 2009,
+      "rank": 12,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 1442757
+    },
+    {
+      "year": 2009,
+      "rank": 13,
+      "format": "SACD",
+      "category": "Physical",
+      "revenue_usd": 1338483
+    },
+    {
+      "year": 2009,
+      "rank": 14,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 1325153
+    },
+    {
+      "year": 2009,
+      "rank": 15,
+      "format": "DVD Audio",
+      "category": "Physical",
+      "revenue_usd": 874739
+    },
+    {
+      "year": 2010,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 1935451202
+    },
+    {
+      "year": 2010,
+      "rank": 2,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 980345231
+    },
+    {
+      "year": 2010,
+      "rank": 3,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 615552538
+    },
+    {
+      "year": 2010,
+      "rank": 4,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 249200000
+    },
+    {
+      "year": 2010,
+      "rank": 5,
+      "format": "Ringtones & Ringbacks",
+      "category": "Digital Downloads",
+      "revenue_usd": 226553123
+    },
+    {
+      "year": 2010,
+      "rank": 6,
+      "format": "Synchronization",
+      "category": "Synchronization",
+      "revenue_usd": 188700000
+    },
+    {
+      "year": 2010,
+      "rank": 7,
+      "format": "Paid Subscriptions (Premium)",
+      "category": "Streaming",
+      "revenue_usd": 106199999
+    },
+    {
+      "year": 2010,
+      "rank": 8,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 104678468
+    },
+    {
+      "year": 2010,
+      "rank": 9,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 53918874
+    },
+    {
+      "year": 2010,
+      "rank": 10,
+      "format": "Download Music Video",
+      "category": "Digital Downloads",
+      "revenue_usd": 26907563
+    },
+    {
+      "year": 2010,
+      "rank": 11,
+      "format": "Kiosk",
+      "category": "Digital Downloads",
+      "revenue_usd": 4085180
+    },
+    {
+      "year": 2010,
+      "rank": 12,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 1349676
+    },
+    {
+      "year": 2010,
+      "rank": 13,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 1219140
+    },
+    {
+      "year": 2010,
+      "rank": 14,
+      "format": "SACD",
+      "category": "Physical",
+      "revenue_usd": 948092
+    },
+    {
+      "year": 2010,
+      "rank": 15,
+      "format": "DVD Audio",
+      "category": "Physical",
+      "revenue_usd": 492041
+    },
+    {
+      "year": 2011,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 1770594661
+    },
+    {
+      "year": 2011,
+      "rank": 2,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 1116789568
+    },
+    {
+      "year": 2011,
+      "rank": 3,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 755540644
+    },
+    {
+      "year": 2011,
+      "rank": 4,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 292000000
+    },
+    {
+      "year": 2011,
+      "rank": 5,
+      "format": "Synchronization",
+      "category": "Synchronization",
+      "revenue_usd": 196500000
+    },
+    {
+      "year": 2011,
+      "rank": 6,
+      "format": "Ringtones & Ringbacks",
+      "category": "Digital Downloads",
+      "revenue_usd": 139674046
+    },
+    {
+      "year": 2011,
+      "rank": 7,
+      "format": "Paid Subscriptions (Premium)",
+      "category": "Streaming",
+      "revenue_usd": 123899998
+    },
+    {
+      "year": 2011,
+      "rank": 8,
+      "format": "Free Streaming",
+      "category": "Streaming",
+      "revenue_usd": 113800000
+    },
+    {
+      "year": 2011,
+      "rank": 9,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 89000274
+    },
+    {
+      "year": 2011,
+      "rank": 10,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 72417475
+    },
+    {
+      "year": 2011,
+      "rank": 11,
+      "format": "Download Music Video",
+      "category": "Digital Downloads",
+      "revenue_usd": 23819810
+    },
+    {
+      "year": 2011,
+      "rank": 12,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 2438281
+    },
+    {
+      "year": 2011,
+      "rank": 13,
+      "format": "Kiosk",
+      "category": "Digital Downloads",
+      "revenue_usd": 1723435
+    },
+    {
+      "year": 2011,
+      "rank": 14,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 1628920
+    },
+    {
+      "year": 2011,
+      "rank": 15,
+      "format": "SACD",
+      "category": "Physical",
+      "revenue_usd": 836552
+    },
+    {
+      "year": 2011,
+      "rank": 16,
+      "format": "DVD Audio",
+      "category": "Physical",
+      "revenue_usd": 164014
+    },
+    {
+      "year": 2012,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 1419362117
+    },
+    {
+      "year": 2012,
+      "rank": 2,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 1206410497
+    },
+    {
+      "year": 2012,
+      "rank": 3,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 850104756
+    },
+    {
+      "year": 2012,
+      "rank": 4,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 462000000
+    },
+    {
+      "year": 2012,
+      "rank": 5,
+      "format": "Paid Subscriptions (Premium)",
+      "category": "Streaming",
+      "revenue_usd": 199941263
+    },
+    {
+      "year": 2012,
+      "rank": 6,
+      "format": "Synchronization",
+      "category": "Synchronization",
+      "revenue_usd": 190597753
+    },
+    {
+      "year": 2012,
+      "rank": 7,
+      "format": "Free Streaming",
+      "category": "Streaming",
+      "revenue_usd": 170935408
+    },
+    {
+      "year": 2012,
+      "rank": 8,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 97480386
+    },
+    {
+      "year": 2012,
+      "rank": 9,
+      "format": "Ringtones & Ringbacks",
+      "category": "Digital Downloads",
+      "revenue_usd": 73828472
+    },
+    {
+      "year": 2012,
+      "rank": 10,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 68732763
+    },
+    {
+      "year": 2012,
+      "rank": 11,
+      "format": "Download Music Video",
+      "category": "Digital Downloads",
+      "revenue_usd": 15322785
+    },
+    {
+      "year": 2012,
+      "rank": 12,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 2514109
+    },
+    {
+      "year": 2012,
+      "rank": 13,
+      "format": "Kiosk",
+      "category": "Digital Downloads",
+      "revenue_usd": 2332424
+    },
+    {
+      "year": 2012,
+      "rank": 14,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 1500976
+    },
+    {
+      "year": 2012,
+      "rank": 15,
+      "format": "SACD",
+      "category": "Physical",
+      "revenue_usd": 748714
+    },
+    {
+      "year": 2012,
+      "rank": 16,
+      "format": "DVD Audio",
+      "category": "Physical",
+      "revenue_usd": 100107
+    },
+    {
+      "year": 2013,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 1251560887
+    },
+    {
+      "year": 2013,
+      "rank": 2,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 1169383543
+    },
+    {
+      "year": 2013,
+      "rank": 3,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 873953652
+    },
+    {
+      "year": 2013,
+      "rank": 4,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 590400000
+    },
+    {
+      "year": 2013,
+      "rank": 5,
+      "format": "Paid Subscriptions (Premium)",
+      "category": "Streaming",
+      "revenue_usd": 321662147
+    },
+    {
+      "year": 2013,
+      "rank": 6,
+      "format": "Free Streaming",
+      "category": "Streaming",
+      "revenue_usd": 220873544
+    },
+    {
+      "year": 2013,
+      "rank": 7,
+      "format": "Synchronization",
+      "category": "Synchronization",
+      "revenue_usd": 189679434
+    },
+    {
+      "year": 2013,
+      "rank": 8,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 128454730
+    },
+    {
+      "year": 2013,
+      "rank": 9,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 55450884
+    },
+    {
+      "year": 2013,
+      "rank": 10,
+      "format": "Ringtones & Ringbacks",
+      "category": "Digital Downloads",
+      "revenue_usd": 45517285
+    },
+    {
+      "year": 2013,
+      "rank": 11,
+      "format": "Download Music Video",
+      "category": "Digital Downloads",
+      "revenue_usd": 12255134
+    },
+    {
+      "year": 2013,
+      "rank": 12,
+      "format": "Kiosk",
+      "category": "Digital Downloads",
+      "revenue_usd": 3940198
+    },
+    {
+      "year": 2013,
+      "rank": 13,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 1763150
+    },
+    {
+      "year": 2013,
+      "rank": 14,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 1286324
+    },
+    {
+      "year": 2013,
+      "rank": 15,
+      "format": "SACD",
+      "category": "Physical",
+      "revenue_usd": 533461
+    },
+    {
+      "year": 2014,
+      "rank": 1,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 1022612984
+    },
+    {
+      "year": 2014,
+      "rank": 2,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 1008886312
+    },
+    {
+      "year": 2014,
+      "rank": 3,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 801794299
+    },
+    {
+      "year": 2014,
+      "rank": 4,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 773400000
+    },
+    {
+      "year": 2014,
+      "rank": 5,
+      "format": "Paid Subscriptions (Premium)",
+      "category": "Streaming",
+      "revenue_usd": 423648807
+    },
+    {
+      "year": 2014,
+      "rank": 6,
+      "format": "Free Streaming",
+      "category": "Streaming",
+      "revenue_usd": 283793409
+    },
+    {
+      "year": 2014,
+      "rank": 7,
+      "format": "Synchronization",
+      "category": "Synchronization",
+      "revenue_usd": 189713099
+    },
+    {
+      "year": 2014,
+      "rank": 8,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 153387706
+    },
+    {
+      "year": 2014,
+      "rank": 9,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 42521194
+    },
+    {
+      "year": 2014,
+      "rank": 10,
+      "format": "Ringtones & Ringbacks",
+      "category": "Digital Downloads",
+      "revenue_usd": 29581483
+    },
+    {
+      "year": 2014,
+      "rank": 11,
+      "format": "Download Music Video",
+      "category": "Digital Downloads",
+      "revenue_usd": 9731821
+    },
+    {
+      "year": 2014,
+      "rank": 12,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 3153021
+    },
+    {
+      "year": 2014,
+      "rank": 13,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 1938438
+    },
+    {
+      "year": 2014,
+      "rank": 14,
+      "format": "Kiosk",
+      "category": "Digital Downloads",
+      "revenue_usd": 1723700
+    },
+    {
+      "year": 2014,
+      "rank": 15,
+      "format": "DVD Audio",
+      "category": "Physical",
+      "revenue_usd": 1266825
+    },
+    {
+      "year": 2014,
+      "rank": 16,
+      "format": "SACD",
+      "category": "Physical",
+      "revenue_usd": 399115
+    },
+    {
+      "year": 2015,
+      "rank": 1,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 870077085
+    },
+    {
+      "year": 2015,
+      "rank": 2,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 844751348
+    },
+    {
+      "year": 2015,
+      "rank": 3,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 802600000
+    },
+    {
+      "year": 2015,
+      "rank": 4,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 747152685
+    },
+    {
+      "year": 2015,
+      "rank": 5,
+      "format": "Paid Subscriptions (Premium)",
+      "category": "Streaming",
+      "revenue_usd": 636189686
+    },
+    {
+      "year": 2015,
+      "rank": 6,
+      "format": "Free Streaming",
+      "category": "Streaming",
+      "revenue_usd": 371990396
+    },
+    {
+      "year": 2015,
+      "rank": 7,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 209912159
+    },
+    {
+      "year": 2015,
+      "rank": 8,
+      "format": "Synchronization",
+      "category": "Synchronization",
+      "revenue_usd": 202934888
+    },
+    {
+      "year": 2015,
+      "rank": 9,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 35353263
+    },
+    {
+      "year": 2015,
+      "rank": 10,
+      "format": "Ringtones & Ringbacks",
+      "category": "Digital Downloads",
+      "revenue_usd": 24773081
+    },
+    {
+      "year": 2015,
+      "rank": 11,
+      "format": "Download Music Video",
+      "category": "Digital Downloads",
+      "revenue_usd": 3368203
+    },
+    {
+      "year": 2015,
+      "rank": 12,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 3333189
+    },
+    {
+      "year": 2015,
+      "rank": 13,
+      "format": "DVD Audio",
+      "category": "Physical",
+      "revenue_usd": 3109509
+    },
+    {
+      "year": 2015,
+      "rank": 14,
+      "format": "Kiosk",
+      "category": "Digital Downloads",
+      "revenue_usd": 2477858
+    },
+    {
+      "year": 2015,
+      "rank": 15,
+      "format": "SACD",
+      "category": "Physical",
+      "revenue_usd": 624666
+    },
+    {
+      "year": 2015,
+      "rank": 16,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 501950
+    },
+    {
+      "year": 2016,
+      "rank": 1,
+      "format": "Paid Subscriptions (Premium)",
+      "category": "Streaming",
+      "revenue_usd": 1202543213
+    },
+    {
+      "year": 2016,
+      "rank": 2,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 954535184
+    },
+    {
+      "year": 2016,
+      "rank": 3,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 647648949
+    },
+    {
+      "year": 2016,
+      "rank": 4,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 635936005
+    },
+    {
+      "year": 2016,
+      "rank": 5,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 597392965
+    },
+    {
+      "year": 2016,
+      "rank": 6,
+      "format": "Free Streaming",
+      "category": "Streaming",
+      "revenue_usd": 476792473
+    },
+    {
+      "year": 2016,
+      "rank": 7,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 224912665
+    },
+    {
+      "year": 2016,
+      "rank": 8,
+      "format": "Synchronization",
+      "category": "Synchronization",
+      "revenue_usd": 214838977
+    },
+    {
+      "year": 2016,
+      "rank": 9,
+      "format": "Paid Subscriptions (Non-Premium)",
+      "category": "Streaming",
+      "revenue_usd": 153792919
+    },
+    {
+      "year": 2016,
+      "rank": 10,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 30165198
+    },
+    {
+      "year": 2016,
+      "rank": 11,
+      "format": "Ringtones & Ringbacks",
+      "category": "Digital Downloads",
+      "revenue_usd": 23630271
+    },
+    {
+      "year": 2016,
+      "rank": 12,
+      "format": "Other Digital",
+      "category": "Digital Downloads",
+      "revenue_usd": 17141663
+    },
+    {
+      "year": 2016,
+      "rank": 13,
+      "format": "Download Music Video",
+      "category": "Digital Downloads",
+      "revenue_usd": 3488510
+    },
+    {
+      "year": 2016,
+      "rank": 14,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 2951271
+    },
+    {
+      "year": 2016,
+      "rank": 15,
+      "format": "Kiosk",
+      "category": "Digital Downloads",
+      "revenue_usd": 2015979
+    },
+    {
+      "year": 2016,
+      "rank": 16,
+      "format": "DVD Audio",
+      "category": "Physical",
+      "revenue_usd": 1535810
+    },
+    {
+      "year": 2016,
+      "rank": 17,
+      "format": "SACD",
+      "category": "Physical",
+      "revenue_usd": 719294
+    },
+    {
+      "year": 2016,
+      "rank": 18,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 48662
+    },
+    {
+      "year": 2017,
+      "rank": 1,
+      "format": "Paid Subscriptions (Premium)",
+      "category": "Streaming",
+      "revenue_usd": 1847868495
+    },
+    {
+      "year": 2017,
+      "rank": 2,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 875932980
+    },
+    {
+      "year": 2017,
+      "rank": 3,
+      "format": "Free Streaming",
+      "category": "Streaming",
+      "revenue_usd": 614264328
+    },
+    {
+      "year": 2017,
+      "rank": 4,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 574743925
+    },
+    {
+      "year": 2017,
+      "rank": 5,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 473267978
+    },
+    {
+      "year": 2017,
+      "rank": 6,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 444747622
+    },
+    {
+      "year": 2017,
+      "rank": 7,
+      "format": "Paid Subscriptions (Non-Premium)",
+      "category": "Streaming",
+      "revenue_usd": 323807691
+    },
+    {
+      "year": 2017,
+      "rank": 8,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 245934247
+    },
+    {
+      "year": 2017,
+      "rank": 9,
+      "format": "Synchronization",
+      "category": "Synchronization",
+      "revenue_usd": 232086523
+    },
+    {
+      "year": 2017,
+      "rank": 10,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 20883121
+    },
+    {
+      "year": 2017,
+      "rank": 11,
+      "format": "Other Digital",
+      "category": "Digital Downloads",
+      "revenue_usd": 16885110
+    },
+    {
+      "year": 2017,
+      "rank": 12,
+      "format": "Ringtones & Ringbacks",
+      "category": "Digital Downloads",
+      "revenue_usd": 15227805
+    },
+    {
+      "year": 2017,
+      "rank": 13,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 3763782
+    },
+    {
+      "year": 2017,
+      "rank": 14,
+      "format": "Download Music Video",
+      "category": "Digital Downloads",
+      "revenue_usd": 2403764
+    },
+    {
+      "year": 2017,
+      "rank": 15,
+      "format": "Kiosk",
+      "category": "Digital Downloads",
+      "revenue_usd": 1570318
+    },
+    {
+      "year": 2017,
+      "rank": 16,
+      "format": "SACD",
+      "category": "Physical",
+      "revenue_usd": 501479
+    },
+    {
+      "year": 2017,
+      "rank": 17,
+      "format": "DVD Audio",
+      "category": "Physical",
+      "revenue_usd": 169721
+    },
+    {
+      "year": 2017,
+      "rank": 18,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 117097
+    },
+    {
+      "year": 2018,
+      "rank": 1,
+      "format": "Paid Subscriptions (Premium)",
+      "category": "Streaming",
+      "revenue_usd": 2537710176
+    },
+    {
+      "year": 2018,
+      "rank": 2,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 1160976851
+    },
+    {
+      "year": 2018,
+      "rank": 3,
+      "format": "Free Streaming",
+      "category": "Streaming",
+      "revenue_usd": 752689023
+    },
+    {
+      "year": 2018,
+      "rank": 4,
+      "format": "Paid Subscriptions (Non-Premium)",
+      "category": "Streaming",
+      "revenue_usd": 416736240
+    },
+    {
+      "year": 2018,
+      "rank": 5,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 372059223
+    },
+    {
+      "year": 2018,
+      "rank": 6,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 353236560
+    },
+    {
+      "year": 2018,
+      "rank": 7,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 347179725
+    },
+    {
+      "year": 2018,
+      "rank": 8,
+      "format": "Synchronization",
+      "category": "Synchronization",
+      "revenue_usd": 285513491
+    },
+    {
+      "year": 2018,
+      "rank": 9,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 268438667
+    },
+    {
+      "year": 2018,
+      "rank": 10,
+      "format": "Other Digital",
+      "category": "Digital Downloads",
+      "revenue_usd": 19839575
+    },
+    {
+      "year": 2018,
+      "rank": 11,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 16163914
+    },
+    {
+      "year": 2018,
+      "rank": 12,
+      "format": "Ringtones & Ringbacks",
+      "category": "Digital Downloads",
+      "revenue_usd": 11365048
+    },
+    {
+      "year": 2018,
+      "rank": 13,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 3453902
+    },
+    {
+      "year": 2018,
+      "rank": 14,
+      "format": "Download Music Video",
+      "category": "Digital Downloads",
+      "revenue_usd": 2250112
+    },
+    {
+      "year": 2018,
+      "rank": 15,
+      "format": "Kiosk",
+      "category": "Digital Downloads",
+      "revenue_usd": 1395793
+    },
+    {
+      "year": 2018,
+      "rank": 16,
+      "format": "SACD",
+      "category": "Physical",
+      "revenue_usd": 499374
+    },
+    {
+      "year": 2018,
+      "rank": 17,
+      "format": "DVD Audio",
+      "category": "Physical",
+      "revenue_usd": 183888
+    },
+    {
+      "year": 2018,
+      "rank": 18,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 9113
+    },
+    {
+      "year": 2019,
+      "rank": 1,
+      "format": "Paid Subscriptions (Premium)",
+      "category": "Streaming",
+      "revenue_usd": 3341021928
+    },
+    {
+      "year": 2019,
+      "rank": 2,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 1115499438
+    },
+    {
+      "year": 2019,
+      "rank": 3,
+      "format": "Free Streaming",
+      "category": "Streaming",
+      "revenue_usd": 1006594360
+    },
+    {
+      "year": 2019,
+      "rank": 4,
+      "format": "Paid Subscriptions (Non-Premium)",
+      "category": "Streaming",
+      "revenue_usd": 357541584
+    },
+    {
+      "year": 2019,
+      "rank": 5,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 351782325
+    },
+    {
+      "year": 2019,
+      "rank": 6,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 321552523
+    },
+    {
+      "year": 2019,
+      "rank": 7,
+      "format": "Synchronization",
+      "category": "Synchronization",
+      "revenue_usd": 281112736
+    },
+    {
+      "year": 2019,
+      "rank": 8,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 273738840
+    },
+    {
+      "year": 2019,
+      "rank": 9,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 264871798
+    },
+    {
+      "year": 2019,
+      "rank": 10,
+      "format": "Other Digital",
+      "category": "Digital Downloads",
+      "revenue_usd": 21512454
+    },
+    {
+      "year": 2019,
+      "rank": 11,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 15212708
+    },
+    {
+      "year": 2019,
+      "rank": 12,
+      "format": "Ringtones & Ringbacks",
+      "category": "Digital Downloads",
+      "revenue_usd": 9330463
+    },
+    {
+      "year": 2019,
+      "rank": 13,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 4291317
+    },
+    {
+      "year": 2019,
+      "rank": 14,
+      "format": "Download Music Video",
+      "category": "Digital Downloads",
+      "revenue_usd": 2012476
+    },
+    {
+      "year": 2019,
+      "rank": 15,
+      "format": "Kiosk",
+      "category": "Digital Downloads",
+      "revenue_usd": 1126346
+    },
+    {
+      "year": 2019,
+      "rank": 16,
+      "format": "DVD Audio",
+      "category": "Physical",
+      "revenue_usd": 710942
+    },
+    {
+      "year": 2019,
+      "rank": 17,
+      "format": "SACD",
+      "category": "Physical",
+      "revenue_usd": 245003
+    },
+    {
+      "year": 2019,
+      "rank": 18,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 34583
+    },
+    {
+      "year": 2020,
+      "rank": 1,
+      "format": "Paid Subscriptions (Premium)",
+      "category": "Streaming",
+      "revenue_usd": 3823665917
+    },
+    {
+      "year": 2020,
+      "rank": 2,
+      "format": "Free Streaming",
+      "category": "Streaming",
+      "revenue_usd": 1196598336
+    },
+    {
+      "year": 2020,
+      "rank": 3,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 1158647615
+    },
+    {
+      "year": 2020,
+      "rank": 4,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 426825331
+    },
+    {
+      "year": 2020,
+      "rank": 5,
+      "format": "Paid Subscriptions (Non-Premium)",
+      "category": "Streaming",
+      "revenue_usd": 402527530
+    },
+    {
+      "year": 2020,
+      "rank": 6,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 274378026
+    },
+    {
+      "year": 2020,
+      "rank": 7,
+      "format": "Synchronization",
+      "category": "Synchronization",
+      "revenue_usd": 265236067
+    },
+    {
+      "year": 2020,
+      "rank": 8,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 230702922
+    },
+    {
+      "year": 2020,
+      "rank": 9,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 222936024
+    },
+    {
+      "year": 2020,
+      "rank": 10,
+      "format": "Other Digital",
+      "category": "Digital Downloads",
+      "revenue_usd": 18890264
+    },
+    {
+      "year": 2020,
+      "rank": 11,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 15755097
+    },
+    {
+      "year": 2020,
+      "rank": 12,
+      "format": "Ringtones & Ringbacks",
+      "category": "Digital Downloads",
+      "revenue_usd": 8833193
+    },
+    {
+      "year": 2020,
+      "rank": 13,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 4021180
+    },
+    {
+      "year": 2020,
+      "rank": 14,
+      "format": "Download Music Video",
+      "category": "Digital Downloads",
+      "revenue_usd": 1961747
+    },
+    {
+      "year": 2020,
+      "rank": 15,
+      "format": "DVD Audio",
+      "category": "Physical",
+      "revenue_usd": 1021603
+    },
+    {
+      "year": 2020,
+      "rank": 16,
+      "format": "Kiosk",
+      "category": "Digital Downloads",
+      "revenue_usd": 806000
+    },
+    {
+      "year": 2020,
+      "rank": 17,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 269570
+    },
+    {
+      "year": 2020,
+      "rank": 18,
+      "format": "SACD",
+      "category": "Physical",
+      "revenue_usd": 133452
+    },
+    {
+      "year": 2021,
+      "rank": 1,
+      "format": "Paid Subscriptions (Premium)",
+      "category": "Streaming",
+      "revenue_usd": 4623927488
+    },
+    {
+      "year": 2021,
+      "rank": 2,
+      "format": "Free Streaming",
+      "category": "Streaming",
+      "revenue_usd": 1733405320
+    },
+    {
+      "year": 2021,
+      "rank": 3,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 1195999034
+    },
+    {
+      "year": 2021,
+      "rank": 4,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 679411527
+    },
+    {
+      "year": 2021,
+      "rank": 5,
+      "format": "Paid Subscriptions (Non-Premium)",
+      "category": "Streaming",
+      "revenue_usd": 491390895
+    },
+    {
+      "year": 2021,
+      "rank": 6,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 337440259
+    },
+    {
+      "year": 2021,
+      "rank": 7,
+      "format": "Synchronization",
+      "category": "Synchronization",
+      "revenue_usd": 306526161
+    },
+    {
+      "year": 2021,
+      "rank": 8,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 218353140
+    },
+    {
+      "year": 2021,
+      "rank": 9,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 191364449
+    },
+    {
+      "year": 2021,
+      "rank": 10,
+      "format": "Other Digital",
+      "category": "Digital Downloads",
+      "revenue_usd": 31104152
+    },
+    {
+      "year": 2021,
+      "rank": 11,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 10915706
+    },
+    {
+      "year": 2021,
+      "rank": 12,
+      "format": "Ringtones & Ringbacks",
+      "category": "Digital Downloads",
+      "revenue_usd": 6861962
+    },
+    {
+      "year": 2021,
+      "rank": 13,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 5055512
+    },
+    {
+      "year": 2021,
+      "rank": 14,
+      "format": "DVD Audio",
+      "category": "Physical",
+      "revenue_usd": 3192148
+    },
+    {
+      "year": 2021,
+      "rank": 15,
+      "format": "Download Music Video",
+      "category": "Digital Downloads",
+      "revenue_usd": 1880406
+    },
+    {
+      "year": 2021,
+      "rank": 16,
+      "format": "Kiosk",
+      "category": "Digital Downloads",
+      "revenue_usd": 433244
+    },
+    {
+      "year": 2021,
+      "rank": 17,
+      "format": "SACD",
+      "category": "Physical",
+      "revenue_usd": 111198
+    },
+    {
+      "year": 2021,
+      "rank": 18,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 44104
+    },
+    {
+      "year": 2022,
+      "rank": 1,
+      "format": "Paid Subscriptions (Premium)",
+      "category": "Streaming",
+      "revenue_usd": 4864877928
+    },
+    {
+      "year": 2022,
+      "rank": 2,
+      "format": "Free Streaming",
+      "category": "Streaming",
+      "revenue_usd": 1822134523
+    },
+    {
+      "year": 2022,
+      "rank": 3,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 1220882777
+    },
+    {
+      "year": 2022,
+      "rank": 4,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 799810167
+    },
+    {
+      "year": 2022,
+      "rank": 5,
+      "format": "Paid Subscriptions (Non-Premium)",
+      "category": "Streaming",
+      "revenue_usd": 570477823
+    },
+    {
+      "year": 2022,
+      "rank": 6,
+      "format": "Synchronization",
+      "category": "Synchronization",
+      "revenue_usd": 382500721
+    },
+    {
+      "year": 2022,
+      "rank": 7,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 270152708
+    },
+    {
+      "year": 2022,
+      "rank": 8,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 167102389
+    },
+    {
+      "year": 2022,
+      "rank": 9,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 152885215
+    },
+    {
+      "year": 2022,
+      "rank": 10,
+      "format": "Other Digital",
+      "category": "Digital Downloads",
+      "revenue_usd": 25914613
+    },
+    {
+      "year": 2022,
+      "rank": 11,
+      "format": "Music Video (Physical)",
+      "category": "Physical",
+      "revenue_usd": 7755230
+    },
+    {
+      "year": 2022,
+      "rank": 12,
+      "format": "Ringtones & Ringbacks",
+      "category": "Digital Downloads",
+      "revenue_usd": 4838022
+    },
+    {
+      "year": 2022,
+      "rank": 13,
+      "format": "CD Single",
+      "category": "Physical",
+      "revenue_usd": 4322556
+    },
+    {
+      "year": 2022,
+      "rank": 14,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 3777913
+    },
+    {
+      "year": 2022,
+      "rank": 15,
+      "format": "Download Music Video",
+      "category": "Digital Downloads",
+      "revenue_usd": 1393940
+    },
+    {
+      "year": 2022,
+      "rank": 16,
+      "format": "Kiosk",
+      "category": "Digital Downloads",
+      "revenue_usd": 162628
+    },
+    {
+      "year": 2022,
+      "rank": 17,
+      "format": "SACD",
+      "category": "Physical",
+      "revenue_usd": 82310
+    },
+    {
+      "year": 2022,
+      "rank": 18,
+      "format": "DVD Audio",
+      "category": "Physical",
+      "revenue_usd": 40736
+    },
+    {
+      "year": 2023,
+      "rank": 1,
+      "format": "Paid Subscriptions (Premium)",
+      "category": "Streaming",
+      "revenue_usd": 5277833466
+    },
+    {
+      "year": 2023,
+      "rank": 2,
+      "format": "Free Streaming",
+      "category": "Streaming",
+      "revenue_usd": 1864534490
+    },
+    {
+      "year": 2023,
+      "rank": 3,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 1322477745
+    },
+    {
+      "year": 2023,
+      "rank": 4,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 906179816
+    },
+    {
+      "year": 2023,
+      "rank": 5,
+      "format": "Paid Subscriptions (Non-Premium)",
+      "category": "Streaming",
+      "revenue_usd": 538122675
+    },
+    {
+      "year": 2023,
+      "rank": 6,
+      "format": "Synchronization",
+      "category": "Synchronization",
+      "revenue_usd": 402460346
+    },
+    {
+      "year": 2023,
+      "rank": 7,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 344574351
+    },
+    {
+      "year": 2023,
+      "rank": 8,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 146575306
+    },
+    {
+      "year": 2023,
+      "rank": 9,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 132808476
+    },
+    {
+      "year": 2023,
+      "rank": 10,
+      "format": "Other Digital",
+      "category": "Digital Downloads",
+      "revenue_usd": 26506389
+    },
+    {
+      "year": 2023,
+      "rank": 11,
+      "format": "Other Physical",
+      "category": "Physical",
+      "revenue_usd": 9573272
+    },
+    {
+      "year": 2023,
+      "rank": 12,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 6133198
+    },
+    {
+      "year": 2023,
+      "rank": 13,
+      "format": "Ringtones & Ringbacks",
+      "category": "Digital Downloads",
+      "revenue_usd": 4885972
+    },
+    {
+      "year": 2023,
+      "rank": 14,
+      "format": "Kiosk",
+      "category": "Digital Downloads",
+      "revenue_usd": 1468323
+    },
+    {
+      "year": 2024,
+      "rank": 1,
+      "format": "Paid Subscriptions (Premium)",
+      "category": "Streaming",
+      "revenue_usd": 5506459112
+    },
+    {
+      "year": 2024,
+      "rank": 2,
+      "format": "Free Streaming",
+      "category": "Streaming",
+      "revenue_usd": 1799537356
+    },
+    {
+      "year": 2024,
+      "rank": 3,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 1360492365
+    },
+    {
+      "year": 2024,
+      "rank": 4,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 954439218
+    },
+    {
+      "year": 2024,
+      "rank": 5,
+      "format": "Paid Subscriptions (Non-Premium)",
+      "category": "Streaming",
+      "revenue_usd": 518709229
+    },
+    {
+      "year": 2024,
+      "rank": 6,
+      "format": "Synchronization",
+      "category": "Synchronization",
+      "revenue_usd": 412632726
+    },
+    {
+      "year": 2024,
+      "rank": 7,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 338947565
+    },
+    {
+      "year": 2024,
+      "rank": 8,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 122252874
+    },
+    {
+      "year": 2024,
+      "rank": 9,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 113320213
+    },
+    {
+      "year": 2024,
+      "rank": 10,
+      "format": "Other Digital",
+      "category": "Digital Downloads",
+      "revenue_usd": 33780046
+    },
+    {
+      "year": 2024,
+      "rank": 11,
+      "format": "Other Physical",
+      "category": "Physical",
+      "revenue_usd": 14734880
+    },
+    {
+      "year": 2024,
+      "rank": 12,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 7395288
+    },
+    {
+      "year": 2024,
+      "rank": 13,
+      "format": "Ringtones & Ringbacks",
+      "category": "Digital Downloads",
+      "revenue_usd": 4204963
+    },
+    {
+      "year": 2024,
+      "rank": 14,
+      "format": "Kiosk",
+      "category": "Digital Downloads",
+      "revenue_usd": 1206431
+    },
+    {
+      "year": 2025,
+      "rank": 1,
+      "format": "Paid Subscriptions (Premium)",
+      "category": "Streaming",
+      "revenue_usd": 5881064635
+    },
+    {
+      "year": 2025,
+      "rank": 2,
+      "format": "Free Streaming",
+      "category": "Streaming",
+      "revenue_usd": 1789272032
+    },
+    {
+      "year": 2025,
+      "rank": 3,
+      "format": "Other Streaming",
+      "category": "Streaming",
+      "revenue_usd": 1308963600
+    },
+    {
+      "year": 2025,
+      "rank": 4,
+      "format": "LP/EP",
+      "category": "Physical",
+      "revenue_usd": 1042866521
+    },
+    {
+      "year": 2025,
+      "rank": 5,
+      "format": "Paid Subscriptions (Non-Premium)",
+      "category": "Streaming",
+      "revenue_usd": 495210366
+    },
+    {
+      "year": 2025,
+      "rank": 6,
+      "format": "Synchronization",
+      "category": "Synchronization",
+      "revenue_usd": 407112273
+    },
+    {
+      "year": 2025,
+      "rank": 7,
+      "format": "CD",
+      "category": "Physical",
+      "revenue_usd": 312381088
+    },
+    {
+      "year": 2025,
+      "rank": 8,
+      "format": "Download Album",
+      "category": "Digital Downloads",
+      "revenue_usd": 110951310
+    },
+    {
+      "year": 2025,
+      "rank": 9,
+      "format": "Download Single",
+      "category": "Digital Downloads",
+      "revenue_usd": 110813719
+    },
+    {
+      "year": 2025,
+      "rank": 10,
+      "format": "Other Digital",
+      "category": "Digital Downloads",
+      "revenue_usd": 45439301
+    },
+    {
+      "year": 2025,
+      "rank": 11,
+      "format": "Vinyl Single",
+      "category": "Physical",
+      "revenue_usd": 15224417
+    },
+    {
+      "year": 2025,
+      "rank": 12,
+      "format": "Other Physical",
+      "category": "Physical",
+      "revenue_usd": 10554236
+    },
+    {
+      "year": 2025,
+      "rank": 13,
+      "format": "Ringtones & Ringbacks",
+      "category": "Digital Downloads",
+      "revenue_usd": 4162301
+    },
+    {
+      "year": 2025,
+      "rank": 14,
+      "format": "Kiosk",
+      "category": "Digital Downloads",
+      "revenue_usd": 1281891
+    }
+  ]
+}

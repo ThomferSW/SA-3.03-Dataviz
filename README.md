@@ -1,28 +1,28 @@
 # Data'Sound
 
-Data'Sound est un projet étudiant de datavisualisation consacré à l’évolution des supports musicaux et aux habitudes d’écoute. La page rassemble quatre graphiques interactifs : une chronologie historique, les écoutes par heure, le nombre de formats par famille et les artistes les plus présents dans les écoutes récentes.
+Data'Sound est un projet étudiant de datavisualisation consacré à l’évolution des supports musicaux depuis 1877. La page rassemble quatre graphiques interactifs : une chronologie des supports, les revenus mondiaux de la musique enregistrée (IFPI), les revenus par format aux États-Unis (RIAA) et le retour du vinyle (RIAA).
 
 ## Données et sources
 
 - `infos.json` regroupe des repères historiques indicatifs sur les supports, les appareils et les modes de distribution. Les sources documentaires sont indiquées sous les graphiques concernés.
-- L’API publique ListenBrainz fournit les 50 dernières écoutes du compte `rob`, utilisées pour les graphiques horaires et le classement des artistes.
+- La RIAA (Recording Industry Association of America) fournit les revenus américains par format, de 1973 à 2025, via sa base de données publique.
+- L’IFPI (International Federation of the Phonographic Industry) fournit les revenus mondiaux de la musique enregistrée, de 1999 à 2025.
 - Les infobulles donnent des précisions sur les éléments survolés. Elles sont également accessibles au clavier.
 - Le lien « Mentions légales » du pied de page ouvre au clic une fenêtre contenant les informations légales, la transparence des données et la confidentialité ; elle se ferme avec Échap ou son bouton de fermeture.
 - Un lien d’évitement facilite l’accès au contenu, les graphiques peuvent être parcourus au clavier et le bouton de la page d’accueil permet d’arrêter ou de relancer la rotation du vinyle.
 - La rotation du vinyle démarre automatiquement, même si le système demande de réduire les animations ; le bouton permet de l’arrêter ou de la relancer.
 
-Les repères de popularité sont estimatifs et ne représentent pas des parts de marché. Les heures d’écoute sont affichées selon le fuseau horaire de l’appareil qui consulte la page.
+Les repères de popularité sont estimatifs et ne représentent pas des parts de marché. Le graphique sur le vinyle utilise des dollars constants 2025 ; les autres revenus sont en dollars courants.
 
 ## Technologies
 
 - HTML et CSS
-- JavaScript (Fetch API)
-- D3.js pour les graphiques
-- ListenBrainz pour les données d’écoute publiques
+- JavaScript et D3.js (chargement des données avec `d3.json`)
+- RIAA pour les revenus américains, IFPI pour les revenus mondiaux
 
 ## Lancer le projet
 
-La page doit être servie via un serveur HTTP local pour permettre le chargement de `infos.json` et de la feuille de style. Par exemple, avec Python installé :
+La page doit être servie via un serveur HTTP local pour permettre le chargement des fichiers JSON (`infos.json`, `ifpi-revenus-mondiaux.json`, `riaa-succession-formats.json`, `riaa-vinyle-cd.json`) et de la feuille de style. Par exemple, avec Python installé :
 
 ```bash
 python -m http.server 8000

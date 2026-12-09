@@ -1,0 +1,130 @@
+{
+  "metadata": {
+    "title": "Le retour du vinyle aux États-Unis",
+    "subtitle": "Revenus du vinyle (LP/EP) et du CD, 2007–2025",
+    "source": "RIAA, US Revenue Database",
+    "scope": "États-Unis",
+    "unit": "dollars constants 2025",
+    "period": {
+      "start": 2007,
+      "end": 2025
+    },
+    "note": "Revenus de gros ajustés à l'inflation (dollars 2025). Le vinyle dépasse le CD en revenus à partir de 2020. La part du vinyle dans le total se calcule dans le graphique : vinyl_usd / total_usd * 100."
+  },
+  "data": [
+    {
+      "year": 2007,
+      "vinyl_usd": 21565833,
+      "cd_usd": 6607564845,
+      "total_usd": 9663405506
+    },
+    {
+      "year": 2008,
+      "vinyl_usd": 51422243,
+      "cd_usd": 4671741832,
+      "total_usd": 7836842132
+    },
+    {
+      "year": 2009,
+      "vinyl_usd": 58067953,
+      "cd_usd": 3700831203,
+      "total_usd": 7304507103
+    },
+    {
+      "year": 2010,
+      "vinyl_usd": 79607092,
+      "cd_usd": 2857545614,
+      "total_usd": 6637411094
+    },
+    {
+      "year": 2011,
+      "vinyl_usd": 103647207,
+      "cd_usd": 2534156180,
+      "total_usd": 6728039890
+    },
+    {
+      "year": 2012,
+      "vinyl_usd": 136689669,
+      "cd_usd": 1990268465,
+      "total_usd": 6677284275
+    },
+    {
+      "year": 2013,
+      "vinyl_usd": 177522466,
+      "cd_usd": 1729637944,
+      "total_usd": 6725367605
+    },
+    {
+      "year": 2014,
+      "vinyl_usd": 208595643,
+      "cd_usd": 1390676077,
+      "total_usd": 6456310835
+    },
+    {
+      "year": 2015,
+      "vinyl_usd": 285126173,
+      "cd_usd": 1147435767,
+      "total_usd": 6464409802
+    },
+    {
+      "year": 2016,
+      "vinyl_usd": 301695609,
+      "cd_usd": 853038225,
+      "total_usd": 6961935059
+    },
+    {
+      "year": 2017,
+      "vinyl_usd": 323012440,
+      "cd_usd": 754874280,
+      "total_usd": 7478786303
+    },
+    {
+      "year": 2018,
+      "vinyl_usd": 344163842,
+      "cd_usd": 477015227,
+      "total_usd": 8397337728
+    },
+    {
+      "year": 2019,
+      "vinyl_usd": 404923722,
+      "cd_usd": 442991418,
+      "total_usd": 9278595071
+    },
+    {
+      "year": 2020,
+      "vinyl_usd": 530941217,
+      "cd_usd": 341307305,
+      "total_usd": 10017636601
+    },
+    {
+      "year": 2021,
+      "vinyl_usd": 807217719,
+      "cd_usd": 400917184,
+      "total_usd": 11687963414
+    },
+    {
+      "year": 2022,
+      "vinyl_usd": 879852675,
+      "cd_usd": 297188749,
+      "total_usd": 11329815240
+    },
+    {
+      "year": 2023,
+      "vinyl_usd": 957454327,
+      "cd_usd": 364071454,
+      "total_usd": 11605650752
+    },
+    {
+      "year": 2024,
+      "vinyl_usd": 979553077,
+      "cd_usd": 347866186,
+      "total_usd": 11482501545
+    },
+    {
+      "year": 2025,
+      "vinyl_usd": 1042866521,
+      "cd_usd": 312381088,
+      "total_usd": 11535297690
+    }
+  ]
+}

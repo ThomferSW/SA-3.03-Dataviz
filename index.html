@@ -9,11 +9,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="vynil.png" />
-    <title>Data'Sound — Supports musicaux et habitudes d’écoute</title>
+    <title>Data'Sound — L’évolution des supports musicaux depuis 1877</title>
 </head>
 
 <body>
-
     <a class="skip-link" href="#contenu-principal">Aller au contenu</a>
     <header id="top">
         <div class="navbar">
@@ -25,10 +24,10 @@
                 <details class="menu-graphiques" id="menu-graphiques">
                     <summary aria-controls="liste-graphiques">Les datavisualisations</summary>
                     <ul class="nav" id="liste-graphiques">
-                        <li><a href="#graphique-supports">Évolution des supports musicaux</a></li>
-                        <li><a href="#graphique-ecoutes">Écoutes par heure locale</a></li>
-                        <li><a href="#graphique-formats">Formats musicaux recensés par famille</a></li>
-                        <li><a href="#graphique-artistes">Artistes les plus présents dans les écoutes récentes</a></li>
+                        <li><a href="#graphique-supports">Chronologie des supports (1877–2026)</a></li>
+                        <li><a href="#graphique-ecoutes">Revenus mondiaux de la musique</a></li>
+                        <li><a href="#graphique-formats">Formats aux États-Unis</a></li>
+                        <li><a href="#graphique-artistes">Le retour du vinyle</a></li>
                     </ul>
                 </details>
                 <a class="lien-mentions-principal mentions-legales-trigger" href="#fenetre-mentions-legales"
@@ -38,143 +37,136 @@
     </header>
 
     <main id="contenu-principal" tabindex="-1">
-    <section class="info" aria-labelledby="titre-principal">
-        <div class="infotext">
-            <h1 id="titre-principal">L’évolution des supports musicaux depuis 1877</h1>
-            <p>Du cylindre phonographique au streaming, les façons d’enregistrer, de diffuser et d’écouter la musique
-                n’ont cessé de changer. Explore les grandes étapes de cette histoire et quelques habitudes d’écoute
-                observées grâce aux données publiques.</p>
-            <button class="controle-vinyle" id="controle-vinyle" type="button"
-                aria-controls="vinyle-en-rotation" aria-describedby="etat-vinyle">
-                Arrêter la rotation du vinyle
-            </button>
-            <span class="visuellement-cache" id="etat-vinyle" role="status" aria-live="polite"></span>
-        </div>
-        <div class="infoimg" role="img"
-            aria-label="Un disque vinyle tourne avec un long bras de lecture posé près de son bord inférieur droit">
-            <svg viewBox="0 0 480 360" aria-hidden="true" focusable="false">
-                <rect width="480" height="360" rx="24" fill="var(--couleur-vert-olive)" />
-                <circle cx="190" cy="180" r="146" fill="var(--couleur-vinyle)" />
-                <g transform="translate(190 180)">
-                    <g class="vinyle-rotation" id="vinyle-en-rotation">
-                        <circle r="137" fill="var(--couleur-vinyle)" stroke="var(--couleur-sillons)" stroke-width="2" />
-                        <circle r="126" fill="none" stroke="var(--couleur-sillons)" stroke-width="2" />
-                        <circle r="116" fill="none" stroke="var(--couleur-sillons)" stroke-width="2" />
-                        <circle r="106" fill="none" stroke="var(--couleur-sillons)" stroke-width="2" />
-                        <circle r="96" fill="none" stroke="var(--couleur-sillons)" stroke-width="2" />
-                        <circle r="86" fill="none" stroke="var(--couleur-sillons)" stroke-width="2" />
-                        <path d="M 0 -133 A 133 133 0 0 1 94 -94" fill="none" stroke="var(--couleur-creme)"
-                            stroke-width="3" stroke-linecap="round" />
-                        <circle r="35" fill="var(--couleur-corail)" />
-                        <circle cx="8" cy="-23" r="3" fill="var(--couleur-vert-olive)" />
-                        <circle cx="-11" cy="13" r="2" fill="var(--couleur-creme)" />
-                        <circle r="5" fill="var(--couleur-vinyle)" />
+        <section class="info" aria-labelledby="titre-principal">
+            <div class="infotext">
+                <h1 id="titre-principal">L’évolution des supports musicaux depuis 1877</h1>
+                <p>Du cylindre phonographique au streaming, les façons d’enregistrer, de diffuser et d’écouter la
+                    musique n’ont cessé de changer. Explore les grandes étapes de cette histoire et l’évolution des
+                    revenus de l’industrie musicale.</p>
+                <button class="controle-vinyle" id="controle-vinyle" type="button" aria-controls="vinyle-en-rotation"
+                    aria-describedby="etat-vinyle">
+                    Arrêter la rotation du vinyle
+                </button>
+                <span class="visuellement-cache" id="etat-vinyle" role="status" aria-live="polite"></span>
+            </div>
+            <div class="infoimg" role="img"
+                aria-label="Un disque vinyle tourne avec un long bras de lecture posé près de son bord inférieur droit">
+                <svg viewBox="0 0 480 360" aria-hidden="true" focusable="false">
+                    <rect width="480" height="360" rx="24" fill="var(--couleur-vert-olive)" />
+                    <circle cx="190" cy="180" r="146" fill="var(--couleur-vinyle)" />
+                    <g transform="translate(190 180)">
+                        <g class="vinyle-rotation" id="vinyle-en-rotation">
+                            <circle r="137" fill="var(--couleur-vinyle)" stroke="var(--couleur-sillons)"
+                                stroke-width="2" />
+                            <circle r="126" fill="none" stroke="var(--couleur-sillons)" stroke-width="2" />
+                            <circle r="116" fill="none" stroke="var(--couleur-sillons)" stroke-width="2" />
+                            <circle r="106" fill="none" stroke="var(--couleur-sillons)" stroke-width="2" />
+                            <circle r="96" fill="none" stroke="var(--couleur-sillons)" stroke-width="2" />
+                            <circle r="86" fill="none" stroke="var(--couleur-sillons)" stroke-width="2" />
+                            <path d="M 0 -133 A 133 133 0 0 1 94 -94" fill="none" stroke="var(--couleur-creme)"
+                                stroke-width="3" stroke-linecap="round" />
+                            <circle r="35" fill="var(--couleur-corail)" />
+                            <circle cx="8" cy="-23" r="3" fill="var(--couleur-vert-olive)" />
+                            <circle cx="-11" cy="13" r="2" fill="var(--couleur-creme)" />
+                            <circle r="5" fill="var(--couleur-vinyle)" />
+                        </g>
                     </g>
-                </g>
-                <circle cx="390" cy="42" r="24" fill="var(--couleur-vert-olive)" stroke="var(--couleur-creme)"
-                    stroke-width="4" />
-                <g class="bras-lecture">
-                    <path d="M390 42 L300 204" fill="none" stroke="var(--couleur-creme)" stroke-width="12"
-                        stroke-linecap="round" />
-                    <path d="M390 42 L300 204" fill="none" stroke="var(--couleur-vert-olive)" stroke-width="4"
-                        stroke-linecap="round" />
-                    <path d="M294 195 L312 202 L305 221 L286 214 Z" fill="var(--couleur-corail)"
-                        stroke="var(--couleur-creme)" stroke-width="3" stroke-linejoin="round" />
-                    <path d="M289 214 L280 226" fill="none" stroke="var(--couleur-creme)" stroke-width="4"
-                        stroke-linecap="round" />
-                    <circle cx="390" cy="42" r="8" fill="var(--couleur-corail)" />
-                </g>
-            </svg>
-        </div>
-    </section>
+                    <circle cx="390" cy="42" r="24" fill="var(--couleur-vert-olive)" stroke="var(--couleur-creme)"
+                        stroke-width="4" />
+                    <g class="bras-lecture">
+                        <path d="M390 42 L300 204" fill="none" stroke="var(--couleur-creme)" stroke-width="12"
+                            stroke-linecap="round" />
+                        <path d="M390 42 L300 204" fill="none" stroke="var(--couleur-vert-olive)" stroke-width="4"
+                            stroke-linecap="round" />
+                        <path d="M294 195 L312 202 L305 221 L286 214 Z" fill="var(--couleur-corail)"
+                            stroke="var(--couleur-creme)" stroke-width="3" stroke-linejoin="round" />
+                        <path d="M289 214 L280 226" fill="none" stroke="var(--couleur-creme)" stroke-width="4"
+                            stroke-linecap="round" />
+                        <circle cx="390" cy="42" r="8" fill="var(--couleur-corail)" />
+                    </g>
+                </svg>
+            </div>
+        </section>
 
-    <section class="datainfo" aria-labelledby="titre-supports">
-        <div class="datagraph">
-            <div id="graphique-supports" class="graphique-supports" role="status" tabindex="-1">
-                Chargement du graphique…
+        <section class="datainfo" aria-labelledby="titre-supports">
+            <div class="datagraph">
+                <div id="graphique-supports" class="graphique-supports" role="status" tabindex="-1">
+                    Chargement du graphique…
+                </div>
+                <p id="sources-dataviz" class="sources-dataviz">
+                    <strong>Sources :</strong> chargement des références…
+                </p>
             </div>
-            <p id="sources-dataviz" class="sources-dataviz">
-                <strong>Sources :</strong> chargement des références…
-            </p>
-        </div>
-        <div class="datatext">
-            <h2 id="titre-supports">Évolution des supports musicaux</h2>
-            <p id="description-supports">Chaque ligne représente un support. Le point corail indique son année
-                d’apparition, la barre colorée sa période de popularité estimée et son contour corail un éventuel
-                regain d’intérêt. La légende précise la famille du support.</p>
-            <p id="dataviz-methodologie" class="dataviz-methodologie">Les périodes de popularité sont indicatives et ne
-                représentent pas des parts de marché.</p>
-        </div>
-    </section>
-    <section class="apidatainfos" aria-labelledby="titre-ecoutes">
-        <div class="apiinfotext">
-            <h2 id="titre-ecoutes">Écoutes par heure locale</h2>
-            <p id="description-ecoutes">Chaque barre indique le nombre d’écoutes enregistrées à cette heure parmi les
-                50 dernières écoutes du compte public « rob ». Les heures sont celles du fuseau horaire de l’appareil
-                qui consulte la page.</p>
-        </div>
-        <div class="apiibfo">
-            <div id="graphique-ecoutes" class="graphique-ecoutes" role="status" tabindex="-1">
-                Chargement des écoutes depuis ListenBrainz…
+            <div class="datatext">
+                <h2 id="titre-supports">La chronologie des supports musicaux (1877–2026)</h2>
+                <p id="description-supports">Chaque ligne représente un support. Le point cerclé de corail indique son
+                    année d’apparition, la barre colorée sa période de popularité estimée, et le contour relié par un
+                    pointillé un éventuel regain d’intérêt. La légende précise la famille du support.</p>
+                <p id="dataviz-methodologie" class="dataviz-methodologie">Les périodes de popularité sont indicatives et
+                    ne
+                    représentent pas des parts de marché.</p>
             </div>
-            <p class="api-sources">
-                <strong>Sources :</strong>
-                <a href="https://listenbrainz.org/" target="_blank" rel="noopener noreferrer">Site web ListenBrainz</a>
-                <a href="https://api.listenbrainz.org/1/user/rob/listens?count=50" target="_blank"
-                    rel="noopener noreferrer">API des 50 dernières écoutes du compte rob</a>
-                <a href="https://listenbrainz.readthedocs.io/" target="_blank" rel="noopener noreferrer">
-                    Documentation de l’API
-                </a>
-            </p>
-        </div>
-    </section>
-    <section class="datainfo" aria-labelledby="titre-formats">
-        <div class="datagraph">
-            <p class="titre-section-graphique" aria-hidden="true">Éléments recensés par famille</p>
-            <div id="graphique-formats" class="graphique-formats" role="status" tabindex="-1">
-                Chargement des données…
+        </section>
+        <section class="apidatainfos" aria-labelledby="titre-ecoutes">
+            <div class="apiinfotext">
+                <h2 id="titre-ecoutes">Les revenus mondiaux de la musique enregistrée</h2>
+                <p id="description-ecoutes">Revenus mondiaux de la musique enregistrée, de 1999 à 2025, en milliards de
+                    dollars
+                    courants. Chaque couleur correspond à une catégorie : physique, streaming, téléchargements, droits
+                    d’exécution et synchronisation. Les deux dernières sont des licences, pas des supports.</p>
             </div>
-            <p class="sources-dataviz">
-                <strong>Sources :</strong> <a href="infos.json">jeu de données infos.json</a>, compilé à partir de
-                références historiques telles que
-                <a href="https://www.loc.gov/collections/national-jukebox/articles-and-essays/history-of-the-cylinder-phonograph/"
-                    target="_blank" rel="noopener noreferrer">Library of Congress</a>,
-                <a href="https://www.sony.com/en/SonyInfo/CorporateInfo/History/" target="_blank"
-                    rel="noopener noreferrer">Sony</a> et
-                <a href="https://www.philips.com/a-w/about/news/archive.html" target="_blank"
-                    rel="noopener noreferrer">Philips</a>.
-            </p>
-        </div>
-        <div class="datatext">
-            <h2 id="titre-formats">Formats musicaux recensés par famille</h2>
-            <p id="description-formats">Le graphique compte les éléments présents dans le jeu de données : supports
-                physiques, appareils de lecture et modes de distribution numérique. Une famille peut réunir des
-                technologies et des périodes différentes.</p>
-            <p class="dataviz-methodologie">Il s’agit d’un classement des repères présentés dans le fichier JSON, pas
-                d’une mesure des ventes ou de la popularité.</p>
-        </div>
-    </section>
-    <section class="apidatainfos" aria-labelledby="titre-artistes">
-        <div class="apiinfotext">
-            <h2 id="titre-artistes">Artistes les plus présents dans les écoutes récentes</h2>
-            <p id="description-artistes">Le classement présente jusqu’à huit artistes, triés par nombre d’apparitions
-                parmi les 50 dernières écoutes du compte public « rob », fournies par ListenBrainz. Il est actualisé
-                au chargement de la page.</p>
-        </div>
-        <div class="apiibfo">
-            <div id="graphique-artistes" class="graphique-artistes" role="status" tabindex="-1">
-                Chargement des artistes depuis ListenBrainz…
+            <div class="apiibfo">
+                <div id="graphique-ecoutes" class="graphique-ecoutes" role="status" tabindex="-1">
+                    Chargement des données IFPI…
+                </div>
+                <p class="api-sources">
+                    <strong>Sources :</strong>
+                    <a href="https://www.ifpi.org/global-music-report/" target="_blank" rel="noopener noreferrer">IFPI,
+                        Global Music Report</a>
+                </p>
             </div>
-            <p class="api-sources">
-                <strong>Sources :</strong>
-                <a href="https://listenbrainz.org/" target="_blank" rel="noopener noreferrer">ListenBrainz</a>
-                <a href="https://api.listenbrainz.org/1/user/rob/listens?count=50" target="_blank"
-                    rel="noopener noreferrer">API des 50 dernières écoutes du compte rob</a>
-                <a href="https://listenbrainz.readthedocs.io/" target="_blank" rel="noopener noreferrer">Documentation
-                    de l’API</a>
-            </p>
-        </div>
-    </section>
+        </section>
+        <section class="datainfo" aria-labelledby="titre-formats">
+            <div class="datagraph">
+                <div id="graphique-formats" class="graphique-formats" role="status" tabindex="-1">
+                    Chargement des données RIAA…
+                </div>
+                <p class="sources-dataviz">
+                    <strong>Sources :</strong>
+                    <a href="https://www.riaa.com/u-s-sales-database/" target="_blank" rel="noopener noreferrer">RIAA,
+                        US
+                        Revenue Database</a>
+                </p>
+            </div>
+            <div class="datatext">
+                <h2 id="titre-formats">Les formats musicaux aux États-Unis en 2025</h2>
+                <p id="description-formats">Revenus de gros des huit premiers formats aux États-Unis en 2025, en
+                    millions de
+                    dollars. Le streaming domine, le vinyle reste le premier support physique et le CD continue de
+                    reculer.</p>
+                <p class="dataviz-methodologie">États-Unis uniquement. Revenus de gros, hors synchronisation. Source :
+                    RIAA.</p>
+            </div>
+        </section>
+        <section class="apidatainfos" aria-labelledby="titre-artistes">
+            <div class="apiinfotext">
+                <h2 id="titre-artistes">Le retour du vinyle aux États-Unis</h2>
+                <p id="description-artistes">Revenus de gros du vinyle par année, de 2007 à 2025, en millions de dollars
+                    constants 2025. Le vinyle dépasse le CD en revenus à partir de 2020 et représente 9 % du marché
+                    américain en 2025.</p>
+            </div>
+            <div class="apiibfo">
+                <div id="graphique-artistes" class="graphique-artistes" role="status" tabindex="-1">
+                    Chargement des données RIAA…
+                </div>
+                <p class="api-sources">
+                    <strong>Sources :</strong>
+                    <a href="https://www.riaa.com/u-s-sales-database/" target="_blank" rel="noopener noreferrer">RIAA,
+                        US
+                        Revenue Database</a>
+                </p>
+            </div>
+        </section>
     </main>
     <footer class="pied-page" id="pied-page" aria-label="Pied de page Data'Sound">
         <div class="pied-page-decor" aria-hidden="true">
@@ -182,8 +174,7 @@
                 <g stroke="var(--couleur-creme)" stroke-linecap="round" stroke-linejoin="round">
                     <rect x="4" y="4" width="152" height="84" rx="12" fill="var(--couleur-vert-foret)"
                         stroke-width="4" />
-                    <rect x="18" y="16" width="124" height="37" rx="5" fill="var(--couleur-creme)"
-                        stroke-width="3" />
+                    <rect x="18" y="16" width="124" height="37" rx="5" fill="var(--couleur-creme)" stroke-width="3" />
                     <circle cx="54" cy="34" r="11" fill="var(--couleur-vert-foret)" stroke-width="2" />
                     <circle cx="106" cy="34" r="11" fill="var(--couleur-vert-foret)" stroke-width="2" />
                     <path d="M40 34h28m24 0h28M60 60h40l9 16H51z" fill="var(--couleur-corail)" stroke-width="2" />
@@ -201,8 +192,7 @@
                 <g stroke="var(--couleur-creme)" stroke-linecap="round" stroke-linejoin="round">
                     <rect x="4" y="4" width="152" height="84" rx="12" fill="var(--couleur-vert-foret)"
                         stroke-width="4" />
-                    <rect x="18" y="16" width="124" height="37" rx="5" fill="var(--couleur-creme)"
-                        stroke-width="3" />
+                    <rect x="18" y="16" width="124" height="37" rx="5" fill="var(--couleur-creme)" stroke-width="3" />
                     <circle cx="54" cy="34" r="11" fill="var(--couleur-vert-foret)" stroke-width="2" />
                     <circle cx="106" cy="34" r="11" fill="var(--couleur-vert-foret)" stroke-width="2" />
                     <path d="M40 34h28m24 0h28M60 60h40l9 16H51z" fill="var(--couleur-corail)" stroke-width="2" />
@@ -220,8 +210,7 @@
                 <g stroke="var(--couleur-creme)" stroke-linecap="round" stroke-linejoin="round">
                     <rect x="4" y="4" width="152" height="84" rx="12" fill="var(--couleur-vert-foret)"
                         stroke-width="4" />
-                    <rect x="18" y="16" width="124" height="37" rx="5" fill="var(--couleur-creme)"
-                        stroke-width="3" />
+                    <rect x="18" y="16" width="124" height="37" rx="5" fill="var(--couleur-creme)" stroke-width="3" />
                     <circle cx="54" cy="34" r="11" fill="var(--couleur-vert-foret)" stroke-width="2" />
                     <circle cx="106" cy="34" r="11" fill="var(--couleur-vert-foret)" stroke-width="2" />
                     <path d="M40 34h28m24 0h28M60 60h40l9 16H51z" fill="var(--couleur-corail)" stroke-width="2" />
@@ -239,8 +228,7 @@
                 <g stroke="var(--couleur-creme)" stroke-linecap="round" stroke-linejoin="round">
                     <rect x="4" y="4" width="152" height="84" rx="12" fill="var(--couleur-vert-foret)"
                         stroke-width="4" />
-                    <rect x="18" y="16" width="124" height="37" rx="5" fill="var(--couleur-creme)"
-                        stroke-width="3" />
+                    <rect x="18" y="16" width="124" height="37" rx="5" fill="var(--couleur-creme)" stroke-width="3" />
                     <circle cx="54" cy="34" r="11" fill="var(--couleur-vert-foret)" stroke-width="2" />
                     <circle cx="106" cy="34" r="11" fill="var(--couleur-vert-foret)" stroke-width="2" />
                     <path d="M40 34h28m24 0h28M60 60h40l9 16H51z" fill="var(--couleur-corail)" stroke-width="2" />
@@ -258,8 +246,7 @@
                 <g stroke="var(--couleur-creme)" stroke-linecap="round" stroke-linejoin="round">
                     <rect x="4" y="4" width="152" height="84" rx="12" fill="var(--couleur-vert-foret)"
                         stroke-width="4" />
-                    <rect x="18" y="16" width="124" height="37" rx="5" fill="var(--couleur-creme)"
-                        stroke-width="3" />
+                    <rect x="18" y="16" width="124" height="37" rx="5" fill="var(--couleur-creme)" stroke-width="3" />
                     <circle cx="54" cy="34" r="11" fill="var(--couleur-vert-foret)" stroke-width="2" />
                     <circle cx="106" cy="34" r="11" fill="var(--couleur-vert-foret)" stroke-width="2" />
                     <path d="M40 34h28m24 0h28M60 60h40l9 16H51z" fill="var(--couleur-corail)" stroke-width="2" />
@@ -276,9 +263,9 @@
             </div>
             <nav class="pied-page-nav" aria-label="Liens du pied de page">
                 <a href="#graphique-supports">Chronologie des supports</a>
-                <a href="#graphique-ecoutes">Écoutes par heure</a>
-                <a href="#titre-formats">Familles de formats</a>
-                <a href="#titre-artistes">Artistes écoutés</a>
+                <a href="#graphique-ecoutes">Revenus mondiaux</a>
+                <a href="#graphique-formats">Formats aux États-Unis</a>
+                <a href="#graphique-artistes">Le retour du vinyle</a>
                 <a class="a-propos-trigger" href="#fenetre-a-propos" aria-haspopup="dialog"
                     aria-controls="fenetre-a-propos">À propos</a>
                 <a id="lien-mentions-legales" class="mentions-legales-trigger" href="#fenetre-mentions-legales"
@@ -303,19 +290,22 @@
                 <p>Data'Sound est un projet étudiant de datavisualisation à visée pédagogique et informative.</p>
 
                 <h3>Données et transparence</h3>
-                <p>Les repères historiques sont compilés dans <a href="infos.json">infos.json</a>. Les graphiques
-                    d’écoute utilisent les données publiques de ListenBrainz.</p>
+                <p>Les repères historiques sont compilés dans <a href="infos.json">infos.json</a>. Les revenus
+                    proviennent de la RIAA pour les États-Unis et de l’IFPI pour le monde.</p>
                 <p>Les données historiques sont indicatives. Projet étudiant à visée pédagogique.</p>
 
                 <h3>Sources des données</h3>
-                <p>Les écoutes présentées proviennent de l’API publique ListenBrainz et du compte « rob ». Les
-                    périodes de popularité historiques ne constituent pas des parts de marché.</p>
+                <p>Les revenus américains proviennent de la <a href="https://www.riaa.com/u-s-sales-database/"
+                        target="_blank" rel="noopener noreferrer">RIAA (US Revenue Database)</a>. Les revenus mondiaux
+                    proviennent de l’<a href="https://www.ifpi.org/global-music-report/" target="_blank"
+                        rel="noopener noreferrer">IFPI (Global Music Report)</a>. Les périodes de popularité
+                    historiques ne constituent pas des parts de marché.</p>
 
                 <h3>Confidentialité</h3>
-                <p>Ce site ne crée pas de compte et ne stocke pas de données personnelles. Le chargement de la police,
-                    de D3.js et des écoutes contacte respectivement Google Fonts, jsDelivr et ListenBrainz. Ces services
-                    peuvent recevoir des données techniques de connexion ; consulte leurs politiques de confidentialité
-                    pour plus d’informations.</p>
+                <p>Ce site ne crée pas de compte et ne stocke pas de données personnelles. Le chargement de la police
+                    et de D3.js contacte respectivement Google Fonts et jsDelivr. Ces services peuvent recevoir des
+                    données techniques de connexion ; consulte leurs politiques de confidentialité pour plus
+                    d’informations.</p>
 
                 <h3>Propriété intellectuelle</h3>
                 <p>Les noms de marques et les contenus cités appartiennent à leurs titulaires respectifs. Les données
@@ -332,11 +322,12 @@
                 </button>
             </header>
             <div class="fenetre-modale-texte">
-                <p>Data'Sound est un projet étudiant de datavisualisation sur l’évolution des supports musicaux et
-                    des habitudes d’écoute.</p>
+                <p>Data'Sound est un projet étudiant de datavisualisation sur l’évolution des supports musicaux
+                    depuis 1877.</p>
                 <h3>Équipe du projet</h3>
                 <ul>
-                    <li><strong>Thomas</strong> — <a href="https://github.com/ThomferSW">Profil GitHub : @ThomferSW</a></li>
+                    <li><strong>Thomas</strong> — <a href="https://github.com/ThomferSW">Profil GitHub : @ThomferSW</a>
+                    </li>
                     <li><strong>Noa</strong> — <a href="https://github.com/nw1st">Profil GitHub : @nw1st</a></li>
                 </ul>
                 <h3>Code source</h3>
